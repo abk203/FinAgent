@@ -1,0 +1,2622 @@
+[
+    {
+        "id": "AMT/2016/page_125.pdf-4",
+        "question": "what were the average tax penalties from 2014 to 2016 in millions",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 9.2 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 9.2 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "gold_answer": "6.3",
+        "gold_numeric_answer": 6.3,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AMT/2016/page_125.pdf-4",
+        "question": "what were the average tax penalties from 2014 to 2016 in millions",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 9.292 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 9.2 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "gold_answer": "6.3",
+        "gold_numeric_answer": 6.3,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "subtle",
+            "original_value": "9.2",
+            "corrupted_value": "9.292",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AMT/2016/page_125.pdf-4",
+        "question": "what were the average tax penalties from 2014 to 2016 in millions",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 10.12 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 9.2 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "gold_answer": "6.3",
+        "gold_numeric_answer": 6.3,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "moderate",
+            "original_value": "9.2",
+            "corrupted_value": "10.120",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AMT/2016/page_125.pdf-4",
+        "question": "what were the average tax penalties from 2014 to 2016 in millions",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 92 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "the company recorded penalties and tax-related interest expense to the tax provision of $ 9.2 million , $ 3.2 million and $ 6.5 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+        },
+        "gold_answer": "6.3",
+        "gold_numeric_answer": 6.3,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "extreme",
+            "original_value": "9.2",
+            "corrupted_value": "92.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "HOLX/2009/page_127.pdf-3",
+        "question": "what percent of the purchase was in cash?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2094800 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "verification_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2094800 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "gold_answer": "34%",
+        "gold_numeric_answer": 0.34024,
+        "corruption_metadata": null
+    },
+    {
+        "id": "HOLX/2009/page_127.pdf-3",
+        "question": "what percent of the purchase was in cash?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2115748 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "verification_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2094800 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "gold_answer": "34%",
+        "gold_numeric_answer": 0.34024,
+        "corruption_metadata": {
+            "evidence_id": "table_5",
+            "severity": "subtle",
+            "original_value": "2094800",
+            "corrupted_value": "2115748.00",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "HOLX/2009/page_127.pdf-3",
+        "question": "what percent of the purchase was in cash?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2304280 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "verification_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2094800 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "gold_answer": "34%",
+        "gold_numeric_answer": 0.34024,
+        "corruption_metadata": {
+            "evidence_id": "table_5",
+            "severity": "moderate",
+            "original_value": "2094800",
+            "corrupted_value": "2304280.00",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "HOLX/2009/page_127.pdf-3",
+        "question": "what percent of the purchase was in cash?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 20948000 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "verification_evidence": {
+            "table_5": "cash portion of consideration the total estimated purchase price of $ 2094800 is $ 6156900 ;",
+            "text_14": "( i ) purchase price the purchase price is as follows: ."
+        },
+        "gold_answer": "34%",
+        "gold_numeric_answer": 0.34024,
+        "corruption_metadata": {
+            "evidence_id": "table_5",
+            "severity": "extreme",
+            "original_value": "2094800",
+            "corrupted_value": "20948000",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AES/2001/page_85.pdf-3",
+        "question": "what percentage of scheduled maturities of total debt are due after 5 years?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 12806 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "verification_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 12806 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "gold_answer": "57.5%",
+        "gold_numeric_answer": 0.57534,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AES/2001/page_85.pdf-3",
+        "question": "what percentage of scheduled maturities of total debt are due after 5 years?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 12934.06 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "verification_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 12806 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "gold_answer": "57.5%",
+        "gold_numeric_answer": 0.57534,
+        "corruption_metadata": {
+            "evidence_id": "table_5",
+            "severity": "subtle",
+            "original_value": "12806",
+            "corrupted_value": "12934.06",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AES/2001/page_85.pdf-3",
+        "question": "what percentage of scheduled maturities of total debt are due after 5 years?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 14086.6 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "verification_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 12806 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "gold_answer": "57.5%",
+        "gold_numeric_answer": 0.57534,
+        "corruption_metadata": {
+            "evidence_id": "table_5",
+            "severity": "moderate",
+            "original_value": "12806",
+            "corrupted_value": "14086.60",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AES/2001/page_85.pdf-3",
+        "question": "what percentage of scheduled maturities of total debt are due after 5 years?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 128060 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "verification_evidence": {
+            "table_5": "2002 the thereafter of $ 2672 is 12806 ;",
+            "table_6": "2002 the total of $ 2672 is $ 22258 ;"
+        },
+        "gold_answer": "57.5%",
+        "gold_numeric_answer": 0.57534,
+        "corruption_metadata": {
+            "evidence_id": "table_5",
+            "severity": "extreme",
+            "original_value": "12806",
+            "corrupted_value": "128060",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "PNC/2012/page_65.pdf-1",
+        "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 10.4 billion of securities held to maturity carried at amortized cost ."
+        },
+        "verification_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 10.4 billion of securities held to maturity carried at amortized cost ."
+        },
+        "gold_answer": "16.93%",
+        "gold_numeric_answer": 16.93811,
+        "corruption_metadata": null
+    },
+    {
+        "id": "PNC/2012/page_65.pdf-1",
+        "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 10.504 billion of securities held to maturity carried at amortized cost ."
+        },
+        "verification_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 10.4 billion of securities held to maturity carried at amortized cost ."
+        },
+        "gold_answer": "16.93%",
+        "gold_numeric_answer": 16.93811,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "subtle",
+            "original_value": "10.4",
+            "corrupted_value": "10.504",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "PNC/2012/page_65.pdf-1",
+        "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 11.44 billion of securities held to maturity carried at amortized cost ."
+        },
+        "verification_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 10.4 billion of securities held to maturity carried at amortized cost ."
+        },
+        "gold_answer": "16.93%",
+        "gold_numeric_answer": 16.93811,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "moderate",
+            "original_value": "10.4",
+            "corrupted_value": "11.440",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "PNC/2012/page_65.pdf-1",
+        "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 104 billion of securities held to maturity carried at amortized cost ."
+        },
+        "verification_evidence": {
+            "text_4": "the carrying amount of investment securities totaled $ 61.4 billion at december 31 , 2012 , which was made up of $ 51.0 billion of securities available for sale carried at fair value and $ 10.4 billion of securities held to maturity carried at amortized cost ."
+        },
+        "gold_answer": "16.93%",
+        "gold_numeric_answer": 16.93811,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "extreme",
+            "original_value": "10.4",
+            "corrupted_value": "104.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-2",
+        "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "verification_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "gold_answer": "2.9266",
+        "gold_numeric_answer": 2.92667,
+        "corruption_metadata": null
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-2",
+        "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 2.9189 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "verification_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "gold_answer": "2.9266",
+        "gold_numeric_answer": 2.92667,
+        "corruption_metadata": {
+            "evidence_id": "table_4",
+            "severity": "subtle",
+            "original_value": "2.89",
+            "corrupted_value": "2.9189",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-2",
+        "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 3.179 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "verification_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "gold_answer": "2.9266",
+        "gold_numeric_answer": 2.92667,
+        "corruption_metadata": {
+            "evidence_id": "table_4",
+            "severity": "moderate",
+            "original_value": "2.89",
+            "corrupted_value": "3.1790",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-2",
+        "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 28.9 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "verification_evidence": {
+            "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+            "text_18": "the following table presents the assumptions related to performance share units granted. ."
+        },
+        "gold_answer": "2.9266",
+        "gold_numeric_answer": 2.92667,
+        "corruption_metadata": {
+            "evidence_id": "table_4",
+            "severity": "extreme",
+            "original_value": "2.89",
+            "corrupted_value": "28.90",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AES/2001/page_33.pdf-1",
+        "question": "what was the difference in the companies high compared to its low sales price for the fourth quarter of 2001?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "verification_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "gold_answer": "6.20",
+        "gold_numeric_answer": 6.2,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AES/2001/page_33.pdf-1",
+        "question": "what was the difference in the companies high compared to its low sales price for the fourth quarter of 2001?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 17.978 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "verification_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "gold_answer": "6.20",
+        "gold_numeric_answer": 6.2,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "subtle",
+            "original_value": "17.80",
+            "corrupted_value": "17.9780",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AES/2001/page_33.pdf-1",
+        "question": "what was the difference in the companies high compared to its low sales price for the fourth quarter of 2001?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 19.58 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "verification_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "gold_answer": "6.20",
+        "gold_numeric_answer": 6.2,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "moderate",
+            "original_value": "17.80",
+            "corrupted_value": "19.5800",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AES/2001/page_33.pdf-1",
+        "question": "what was the difference in the companies high compared to its low sales price for the fourth quarter of 2001?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 178 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "verification_evidence": {
+            "table_3": "2001 first quarter the fourth quarter of high $ 60.15 is 17.80 ; the fourth quarter of low $ 41.30 is 11.60 ; the fourth quarter of 2000 first quarter is fourth quarter ; the fourth quarter of high $ 44.72 is 72.81 ; the fourth quarter of low $ 34.25 is 45.00 ;"
+        },
+        "gold_answer": "6.20",
+        "gold_numeric_answer": 6.2,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "extreme",
+            "original_value": "17.80",
+            "corrupted_value": "178.00",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-1",
+        "question": "what was the average cash flow provided from operating activities from 2005 to to 2007 $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 .",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "verification_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "gold_answer": "145.97",
+        "gold_numeric_answer": 640.9,
+        "corruption_metadata": null
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-1",
+        "question": "what was the average cash flow provided from operating activities from 2005 to to 2007 $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 .",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 205.434 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "verification_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "gold_answer": "145.97",
+        "gold_numeric_answer": 640.9,
+        "corruption_metadata": {
+            "evidence_id": "text_3",
+            "severity": "subtle",
+            "original_value": "203.4",
+            "corrupted_value": "205.434",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-1",
+        "question": "what was the average cash flow provided from operating activities from 2005 to to 2007 $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 .",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 223.74 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "verification_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "gold_answer": "145.97",
+        "gold_numeric_answer": 640.9,
+        "corruption_metadata": {
+            "evidence_id": "text_3",
+            "severity": "moderate",
+            "original_value": "203.4",
+            "corrupted_value": "223.740",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-1",
+        "question": "what was the average cash flow provided from operating activities from 2005 to to 2007 $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 .",
+        "complexity": "hard",
+        "num_operations": 3,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 2034 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "verification_evidence": {
+            "text_3": "cash flow provided from operating activities was $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million in 2005 ."
+        },
+        "gold_answer": "145.97",
+        "gold_numeric_answer": 640.9,
+        "corruption_metadata": {
+            "evidence_id": "text_3",
+            "severity": "extreme",
+            "original_value": "203.4",
+            "corrupted_value": "2034.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "CME/2017/page_40.pdf-1",
+        "question": "what is the anualized return for cme group from 2012 to 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 370.32 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "verification_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 370.32 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "gold_answer": "22%",
+        "gold_numeric_answer": 0.22004,
+        "corruption_metadata": null
+    },
+    {
+        "id": "CME/2017/page_40.pdf-1",
+        "question": "what is the anualized return for cme group from 2012 to 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 374.0232 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "verification_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 370.32 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "gold_answer": "22%",
+        "gold_numeric_answer": 0.22004,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "subtle",
+            "original_value": "370.32",
+            "corrupted_value": "374.0232",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "CME/2017/page_40.pdf-1",
+        "question": "what is the anualized return for cme group from 2012 to 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 407.352 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "verification_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 370.32 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "gold_answer": "22%",
+        "gold_numeric_answer": 0.22004,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "moderate",
+            "original_value": "370.32",
+            "corrupted_value": "407.3520",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "CME/2017/page_40.pdf-1",
+        "question": "what is the anualized return for cme group from 2012 to 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 3703.2 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "verification_evidence": {
+            "table_1": "the cme group inc . of 2013 is $ 164.01 ; the cme group inc . of 2014 is $ 194.06 ; the cme group inc . of 2015 is $ 208.95 ; the cme group inc . of 2016 is $ 279.85 ; the cme group inc . of 2017 is $ 370.32 ;",
+            "text_3": "an investment of $ 100 ( with reinvestment of all dividends ) is assumed to have been made in our class a common stock , in the peer group and the s&p 500 index on december 31 , 2012 , and its relative performance is tracked through december 31 , 2017 ."
+        },
+        "gold_answer": "22%",
+        "gold_numeric_answer": 0.22004,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "extreme",
+            "original_value": "370.32",
+            "corrupted_value": "3703.20",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "IP/2006/page_75.pdf-1",
+        "question": "at december 31 , 2006 , what percentage of total future minimum commitments under existing non-cancelable leases and purchase obligations from lease obligations is due in 2007?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 144 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "verification_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 144 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "gold_answer": "6%",
+        "gold_numeric_answer": 0.05823,
+        "corruption_metadata": null
+    },
+    {
+        "id": "IP/2006/page_75.pdf-1",
+        "question": "at december 31 , 2006 , what percentage of total future minimum commitments under existing non-cancelable leases and purchase obligations from lease obligations is due in 2007?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 145.44 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "verification_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 144 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "gold_answer": "6%",
+        "gold_numeric_answer": 0.05823,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "subtle",
+            "original_value": "144",
+            "corrupted_value": "145.44",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "IP/2006/page_75.pdf-1",
+        "question": "at december 31 , 2006 , what percentage of total future minimum commitments under existing non-cancelable leases and purchase obligations from lease obligations is due in 2007?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 158.4 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "verification_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 144 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "gold_answer": "6%",
+        "gold_numeric_answer": 0.05823,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "moderate",
+            "original_value": "144",
+            "corrupted_value": "158.40",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "IP/2006/page_75.pdf-1",
+        "question": "at december 31 , 2006 , what percentage of total future minimum commitments under existing non-cancelable leases and purchase obligations from lease obligations is due in 2007?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 1440 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "verification_evidence": {
+            "table_1": "in millions the lease obligations ( a ) of 2007 is $ 144 ; the lease obligations ( a ) of 2008 is $ 117 ; the lease obligations ( a ) of 2009 is $ 94 ; the lease obligations ( a ) of 2010 is $ 74 ; the lease obligations ( a ) of 2011 is $ 60 ; the lease obligations ( a ) of thereafter is $ 110 ;",
+            "table_3": "in millions the total of 2007 is $ 2473 ; the total of 2008 is $ 579 ; the total of 2009 is $ 456 ; the total of 2010 is $ 426 ; the total of 2011 is $ 383 ; the total of thereafter is $ 1904 ;"
+        },
+        "gold_answer": "6%",
+        "gold_numeric_answer": 0.05823,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "extreme",
+            "original_value": "144",
+            "corrupted_value": "1440",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "MAS/2017/page_27.pdf-2",
+        "question": "what was the difference in percentage cumulative total shareholder return on masco common stock versus the s&p 500 index for the five year period ended 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 206.49 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 206.49 ;"
+        },
+        "gold_answer": "",
+        "gold_numeric_answer": 1.1197,
+        "corruption_metadata": null
+    },
+    {
+        "id": "MAS/2017/page_27.pdf-2",
+        "question": "what was the difference in percentage cumulative total shareholder return on masco common stock versus the s&p 500 index for the five year period ended 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 208.5549 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 206.49 ;"
+        },
+        "gold_answer": "",
+        "gold_numeric_answer": 1.1197,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "subtle",
+            "original_value": "206.49",
+            "corrupted_value": "208.5549",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "MAS/2017/page_27.pdf-2",
+        "question": "what was the difference in percentage cumulative total shareholder return on masco common stock versus the s&p 500 index for the five year period ended 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 227.139 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 206.49 ;"
+        },
+        "gold_answer": "",
+        "gold_numeric_answer": 1.1197,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "moderate",
+            "original_value": "206.49",
+            "corrupted_value": "227.1390",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "MAS/2017/page_27.pdf-2",
+        "question": "what was the difference in percentage cumulative total shareholder return on masco common stock versus the s&p 500 index for the five year period ended 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 2064.9 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the masco of 2013 is $ 138.48 ; the masco of 2014 is $ 155.26 ; the masco of 2015 is $ 200.79 ; the masco of 2016 is $ 227.08 ; the masco of 2017 is $ 318.46 ;",
+            "table_2": "the s&p 500 index of 2013 is $ 132.04 ; the s&p 500 index of 2014 is $ 149.89 ; the s&p 500 index of 2015 is $ 151.94 ; the s&p 500 index of 2016 is $ 169.82 ; the s&p 500 index of 2017 is $ 206.49 ;"
+        },
+        "gold_answer": "",
+        "gold_numeric_answer": 1.1197,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "extreme",
+            "original_value": "206.49",
+            "corrupted_value": "2064.90",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AWK/2013/page_122.pdf-2",
+        "question": "as of december 31.2013 what was the ratio of the interest and penalty as a percent of the total unrecognized tax benefits",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 177947 ;"
+        },
+        "verification_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 177947 ;"
+        },
+        "gold_answer": "0.13%",
+        "gold_numeric_answer": 0.00136,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AWK/2013/page_122.pdf-2",
+        "question": "as of december 31.2013 what was the ratio of the interest and penalty as a percent of the total unrecognized tax benefits",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 179726.47 ;"
+        },
+        "verification_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 177947 ;"
+        },
+        "gold_answer": "0.13%",
+        "gold_numeric_answer": 0.00136,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "subtle",
+            "original_value": "177947",
+            "corrupted_value": "179726.47",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AWK/2013/page_122.pdf-2",
+        "question": "as of december 31.2013 what was the ratio of the interest and penalty as a percent of the total unrecognized tax benefits",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 195741.7 ;"
+        },
+        "verification_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 177947 ;"
+        },
+        "gold_answer": "0.13%",
+        "gold_numeric_answer": 0.00136,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "moderate",
+            "original_value": "177947",
+            "corrupted_value": "195741.70",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AWK/2013/page_122.pdf-2",
+        "question": "as of december 31.2013 what was the ratio of the interest and penalty as a percent of the total unrecognized tax benefits",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 1779470 ;"
+        },
+        "verification_evidence": {
+            "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense .",
+            "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 177947 ;"
+        },
+        "gold_answer": "0.13%",
+        "gold_numeric_answer": 0.00136,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "extreme",
+            "original_value": "177947",
+            "corrupted_value": "1779470",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AMT/2003/page_102.pdf-2",
+        "question": "what is the expected percentage change in aggregate principal payments of long-term debt from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 109435 ;"
+        },
+        "verification_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 109435 ;"
+        },
+        "gold_answer": "48.5%",
+        "gold_numeric_answer": 0.48519,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AMT/2003/page_102.pdf-2",
+        "question": "what is the expected percentage change in aggregate principal payments of long-term debt from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 110529.35 ;"
+        },
+        "verification_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 109435 ;"
+        },
+        "gold_answer": "48.5%",
+        "gold_numeric_answer": 0.48519,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "subtle",
+            "original_value": "109435",
+            "corrupted_value": "110529.35",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AMT/2003/page_102.pdf-2",
+        "question": "what is the expected percentage change in aggregate principal payments of long-term debt from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 120378.5 ;"
+        },
+        "verification_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 109435 ;"
+        },
+        "gold_answer": "48.5%",
+        "gold_numeric_answer": 0.48519,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "moderate",
+            "original_value": "109435",
+            "corrupted_value": "120378.50",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AMT/2003/page_102.pdf-2",
+        "question": "what is the expected percentage change in aggregate principal payments of long-term debt from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 1094350 ;"
+        },
+        "verification_evidence": {
+            "table_1": "2004 the 2005 of $ 73684 is 109435 ;"
+        },
+        "gold_answer": "48.5%",
+        "gold_numeric_answer": 0.48519,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "extreme",
+            "original_value": "109435",
+            "corrupted_value": "1094350",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AMT/2012/page_118.pdf-4",
+        "question": "for the vivo acquisition how many of the allowed towers were actually purchased under the final amended purchase agreement?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 192 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "verification_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 192 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "gold_answer": "94%",
+        "gold_numeric_answer": 0.94,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AMT/2012/page_118.pdf-4",
+        "question": "for the vivo acquisition how many of the allowed towers were actually purchased under the final amended purchase agreement?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 193.92 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "verification_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 192 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "gold_answer": "94%",
+        "gold_numeric_answer": 0.94,
+        "corruption_metadata": {
+            "evidence_id": "text_17",
+            "severity": "subtle",
+            "original_value": "192",
+            "corrupted_value": "193.92",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AMT/2012/page_118.pdf-4",
+        "question": "for the vivo acquisition how many of the allowed towers were actually purchased under the final amended purchase agreement?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 211.2 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "verification_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 192 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "gold_answer": "94%",
+        "gold_numeric_answer": 0.94,
+        "corruption_metadata": {
+            "evidence_id": "text_17",
+            "severity": "moderate",
+            "original_value": "192",
+            "corrupted_value": "211.20",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AMT/2012/page_118.pdf-4",
+        "question": "for the vivo acquisition how many of the allowed towers were actually purchased under the final amended purchase agreement?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 1920 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "verification_evidence": {
+            "text_16": "in addition , the company and vivo amended the asset purchase agreement to allow for the acquisition of up to an additional 300 communications sites by the company , subject to regulatory approval .",
+            "text_17": "on august 31 , 2012 , the company purchased an additional 192 communications sites from vivo for an aggregate purchase price of $ 32.7 million , subject to post-closing adjustments. .",
+            "text_12": "brazil 2014vivo acquisition 2014on march 30 , 2012 , the company entered into a definitive agreement to purchase up to 1500 towers from vivo s.a .",
+            "text_14": "pursuant to the agreement , on march 30 , 2012 , the company purchased 800 communications sites for an aggregate purchase price of $ 151.7 million .",
+            "text_15": "on june 30 , 2012 , the company purchased the remaining 700 communications sites for an aggregate purchase price of $ 126.3 million , subject to post-closing adjustments ."
+        },
+        "gold_answer": "94%",
+        "gold_numeric_answer": 0.94,
+        "corruption_metadata": {
+            "evidence_id": "text_17",
+            "severity": "extreme",
+            "original_value": "192",
+            "corrupted_value": "1920",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "RSG/2016/page_139.pdf-1",
+        "question": "what was the percent of the change in the weighted average cost per share from 2015 to 2016",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 41.39 ;"
+        },
+        "verification_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 41.39 ;"
+        },
+        "gold_answer": "17.32%",
+        "gold_numeric_answer": 0.17323,
+        "corruption_metadata": null
+    },
+    {
+        "id": "RSG/2016/page_139.pdf-1",
+        "question": "what was the percent of the change in the weighted average cost per share from 2015 to 2016",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 41.8039 ;"
+        },
+        "verification_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 41.39 ;"
+        },
+        "gold_answer": "17.32%",
+        "gold_numeric_answer": 0.17323,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "subtle",
+            "original_value": "41.39",
+            "corrupted_value": "41.8039",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "RSG/2016/page_139.pdf-1",
+        "question": "what was the percent of the change in the weighted average cost per share from 2015 to 2016",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 45.529 ;"
+        },
+        "verification_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 41.39 ;"
+        },
+        "gold_answer": "17.32%",
+        "gold_numeric_answer": 0.17323,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "moderate",
+            "original_value": "41.39",
+            "corrupted_value": "45.5290",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "RSG/2016/page_139.pdf-1",
+        "question": "what was the percent of the change in the weighted average cost per share from 2015 to 2016",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 413.9 ;"
+        },
+        "verification_evidence": {
+            "table_3": "the weighted average cost per share of 2016 is $ 48.56 ; the weighted average cost per share of 2015 is $ 41.39 ;"
+        },
+        "gold_answer": "17.32%",
+        "gold_numeric_answer": 0.17323,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "extreme",
+            "original_value": "41.39",
+            "corrupted_value": "413.90",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AMT/2005/page_102.pdf-2",
+        "question": "what is the percentage change in impairment charges and net losses from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 16.8 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 16.8 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "gold_answer": "-5.1%",
+        "gold_numeric_answer": -0.05085,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AMT/2005/page_102.pdf-2",
+        "question": "what is the percentage change in impairment charges and net losses from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 16.968 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 16.8 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "gold_answer": "-5.1%",
+        "gold_numeric_answer": -0.05085,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "subtle",
+            "original_value": "16.8",
+            "corrupted_value": "16.968",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AMT/2005/page_102.pdf-2",
+        "question": "what is the percentage change in impairment charges and net losses from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 18.48 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 16.8 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "gold_answer": "-5.1%",
+        "gold_numeric_answer": -0.05085,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "moderate",
+            "original_value": "16.8",
+            "corrupted_value": "18.480",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AMT/2005/page_102.pdf-2",
+        "question": "what is the percentage change in impairment charges and net losses from 2004 to 2005?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 168 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "verification_evidence": {
+            "text_4": "as a result , the company recorded impairment charges and net losses of approximately $ 16.8 million , $ 17.7 million and $ 19.1 million for the years ended december 31 , 2005 , 2004 and 2003 , respectively ."
+        },
+        "gold_answer": "-5.1%",
+        "gold_numeric_answer": -0.05085,
+        "corruption_metadata": {
+            "evidence_id": "text_4",
+            "severity": "extreme",
+            "original_value": "16.8",
+            "corrupted_value": "168.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-3",
+        "question": "what was the percent of the change in the volatility factor",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "verification_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "gold_answer": "-5%",
+        "gold_numeric_answer": -0.0495,
+        "corruption_metadata": null
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-3",
+        "question": "what was the percent of the change in the volatility factor",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 29.088 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "verification_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "gold_answer": "-5%",
+        "gold_numeric_answer": -0.0495,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "subtle",
+            "original_value": "28.8",
+            "corrupted_value": "29.088",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-3",
+        "question": "what was the percent of the change in the volatility factor",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 31.68 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "verification_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "gold_answer": "-5%",
+        "gold_numeric_answer": -0.0495,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "moderate",
+            "original_value": "28.8",
+            "corrupted_value": "31.680",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "DVN/2015/page_79.pdf-3",
+        "question": "what was the percent of the change in the volatility factor",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 288 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "verification_evidence": {
+            "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+        },
+        "gold_answer": "-5%",
+        "gold_numeric_answer": -0.0495,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "extreme",
+            "original_value": "28.8",
+            "corrupted_value": "288.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-1",
+        "question": "as of december 31 , 2017 what was the value of the granted share awards",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_2": "the granted of number of performance share awards is 160196 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the granted of number of performance share awards is 160196 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "gold_answer": "9294571.92",
+        "gold_numeric_answer": 9294571.92,
+        "corruption_metadata": null
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-1",
+        "question": "as of december 31 , 2017 what was the value of the granted share awards",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_2": "the granted of number of performance share awards is 161797.96 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the granted of number of performance share awards is 160196 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "gold_answer": "9294571.92",
+        "gold_numeric_answer": 9294571.92,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "subtle",
+            "original_value": "160196",
+            "corrupted_value": "161797.96",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-1",
+        "question": "as of december 31 , 2017 what was the value of the granted share awards",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_2": "the granted of number of performance share awards is 176215.6 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the granted of number of performance share awards is 160196 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "gold_answer": "9294571.92",
+        "gold_numeric_answer": 9294571.92,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "moderate",
+            "original_value": "160196",
+            "corrupted_value": "176215.60",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-1",
+        "question": "as of december 31 , 2017 what was the value of the granted share awards",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_2": "the granted of number of performance share awards is 1601960 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the granted of number of performance share awards is 160196 ; the granted of weighted-averagegrant-datefair value is 58.02 ;"
+        },
+        "gold_answer": "9294571.92",
+        "gold_numeric_answer": 9294571.92,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "extreme",
+            "original_value": "160196",
+            "corrupted_value": "1601960",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "ETR/2016/page_150.pdf-1",
+        "question": "what is the total expected payments on the bonds for the next 5 years for entergy louisiana investment recovery funding?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "verification_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "gold_answer": "100.9",
+        "gold_numeric_answer": 100.9,
+        "corruption_metadata": null
+    },
+    {
+        "id": "ETR/2016/page_150.pdf-1",
+        "question": "what is the total expected payments on the bonds for the next 5 years for entergy louisiana investment recovery funding?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.432 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "verification_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "gold_answer": "100.9",
+        "gold_numeric_answer": 100.9,
+        "corruption_metadata": {
+            "evidence_id": "text_1",
+            "severity": "subtle",
+            "original_value": "23.2",
+            "corrupted_value": "23.432",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "ETR/2016/page_150.pdf-1",
+        "question": "what is the total expected payments on the bonds for the next 5 years for entergy louisiana investment recovery funding?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 25.52 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "verification_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "gold_answer": "100.9",
+        "gold_numeric_answer": 100.9,
+        "corruption_metadata": {
+            "evidence_id": "text_1",
+            "severity": "moderate",
+            "original_value": "23.2",
+            "corrupted_value": "25.520",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "ETR/2016/page_150.pdf-1",
+        "question": "what is the total expected payments on the bonds for the next 5 years for entergy louisiana investment recovery funding?",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 232 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "verification_evidence": {
+            "text_1": "although the principal amount is not due until the date given in the tables above , entergy louisiana investment recovery funding expects to make principal payments on the bonds over the next five years in the amounts of $ 21.7 million for 2017 , $ 22.3 million for 2018 , $ 22.7 million for 2019 , $ 23.2 million for 2020 , and $ 11 million for 2021 ."
+        },
+        "gold_answer": "100.9",
+        "gold_numeric_answer": 100.9,
+        "corruption_metadata": {
+            "evidence_id": "text_1",
+            "severity": "extreme",
+            "original_value": "23.2",
+            "corrupted_value": "232.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-2",
+        "question": "based on the cash dividends paid , how many common stock shares were outstanding?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 64.8 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "verification_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 64.8 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "gold_answer": "58909091",
+        "gold_numeric_answer": -900842.52252,
+        "corruption_metadata": null
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-2",
+        "question": "based on the cash dividends paid , how many common stock shares were outstanding?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 65.448 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "verification_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 64.8 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "gold_answer": "58909091",
+        "gold_numeric_answer": -900842.52252,
+        "corruption_metadata": {
+            "evidence_id": "text_23",
+            "severity": "subtle",
+            "original_value": "64.8",
+            "corrupted_value": "65.448",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-2",
+        "question": "based on the cash dividends paid , how many common stock shares were outstanding?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 71.28 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "verification_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 64.8 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "gold_answer": "58909091",
+        "gold_numeric_answer": -900842.52252,
+        "corruption_metadata": {
+            "evidence_id": "text_23",
+            "severity": "moderate",
+            "original_value": "64.8",
+            "corrupted_value": "71.280",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "SNA/2007/page_49.pdf-2",
+        "question": "based on the cash dividends paid , how many common stock shares were outstanding?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 648 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "verification_evidence": {
+            "table_1": "the cash dividends paid per common share of 2007 is $ 1.11 ; the cash dividends paid per common share of 2006 is $ 1.08 ; the cash dividends paid per common share of 2005 is $ 1.00 ;",
+            "text_8": "capital spending in 2006 and 2007 also included higher levels of spending to support the company 2019s strategic supply chain and other growth initiatives , including the expansion of the company 2019s manufacturing capabilities in lower-cost regions and emerging markets , and for the replacement and enhancement of its existing global enterprise resource planning ( erp ) management information system , which will continue over a period of several years .",
+            "text_23": "cash dividends paid in 2007 , 2006 and 2005 totaled $ 64.8 million , $ 63.6 million and $ 57.8 million , respectively ."
+        },
+        "gold_answer": "58909091",
+        "gold_numeric_answer": -900842.52252,
+        "corruption_metadata": {
+            "evidence_id": "text_23",
+            "severity": "extreme",
+            "original_value": "64.8",
+            "corrupted_value": "648.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-2",
+        "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+        },
+        "verification_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+        },
+        "gold_answer": "10.6%",
+        "gold_numeric_answer": 0.10563,
+        "corruption_metadata": null
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-2",
+        "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.9437 and $ 46.21 , respectively ."
+        },
+        "verification_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+        },
+        "gold_answer": "10.6%",
+        "gold_numeric_answer": 0.10563,
+        "corruption_metadata": {
+            "evidence_id": "text_13",
+            "severity": "subtle",
+            "original_value": "57.37",
+            "corrupted_value": "57.9437",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-2",
+        "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 63.107 and $ 46.21 , respectively ."
+        },
+        "verification_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+        },
+        "gold_answer": "10.6%",
+        "gold_numeric_answer": 0.10563,
+        "corruption_metadata": {
+            "evidence_id": "text_13",
+            "severity": "moderate",
+            "original_value": "57.37",
+            "corrupted_value": "63.1070",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "FBHS/2017/page_83.pdf-2",
+        "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 573.7 and $ 46.21 , respectively ."
+        },
+        "verification_evidence": {
+            "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+            "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+        },
+        "gold_answer": "10.6%",
+        "gold_numeric_answer": 0.10563,
+        "corruption_metadata": {
+            "evidence_id": "text_13",
+            "severity": "extreme",
+            "original_value": "57.37",
+            "corrupted_value": "573.70",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "HWM/2017/page_42.pdf-2",
+        "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "verification_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "gold_answer": "22.25%",
+        "gold_numeric_answer": -0.96929,
+        "corruption_metadata": null
+    },
+    {
+        "id": "HWM/2017/page_42.pdf-2",
+        "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 101 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "verification_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "gold_answer": "22.25%",
+        "gold_numeric_answer": -0.96929,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "subtle",
+            "original_value": "100",
+            "corrupted_value": "101.00",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "HWM/2017/page_42.pdf-2",
+        "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 110 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "verification_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "gold_answer": "22.25%",
+        "gold_numeric_answer": -0.96929,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "moderate",
+            "original_value": "100",
+            "corrupted_value": "110.00",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "HWM/2017/page_42.pdf-2",
+        "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 1000 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "verification_evidence": {
+            "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+            "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+        },
+        "gold_answer": "22.25%",
+        "gold_numeric_answer": -0.96929,
+        "corruption_metadata": {
+            "evidence_id": "table_3",
+            "severity": "extreme",
+            "original_value": "100",
+            "corrupted_value": "1000",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "ETR/2004/page_239.pdf-3",
+        "question": "what is the growth rate in net revenue for entergy mississippi , inc . in 2003?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 426.6 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 426.6 ;"
+        },
+        "gold_answer": "12.2%",
+        "gold_numeric_answer": 0.12204,
+        "corruption_metadata": null
+    },
+    {
+        "id": "ETR/2004/page_239.pdf-3",
+        "question": "what is the growth rate in net revenue for entergy mississippi , inc . in 2003?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 430.866 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 426.6 ;"
+        },
+        "gold_answer": "12.2%",
+        "gold_numeric_answer": 0.12204,
+        "corruption_metadata": {
+            "evidence_id": "table_4",
+            "severity": "subtle",
+            "original_value": "426.6",
+            "corrupted_value": "430.866",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "ETR/2004/page_239.pdf-3",
+        "question": "what is the growth rate in net revenue for entergy mississippi , inc . in 2003?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 469.26 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 426.6 ;"
+        },
+        "gold_answer": "12.2%",
+        "gold_numeric_answer": 0.12204,
+        "corruption_metadata": {
+            "evidence_id": "table_4",
+            "severity": "moderate",
+            "original_value": "426.6",
+            "corrupted_value": "469.260",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "ETR/2004/page_239.pdf-3",
+        "question": "what is the growth rate in net revenue for entergy mississippi , inc . in 2003?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 4266 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the 2002 net revenue of ( in millions ) is $ 380.2 ;",
+            "table_4": "the 2003 net revenue of ( in millions ) is $ 426.6 ;"
+        },
+        "gold_answer": "12.2%",
+        "gold_numeric_answer": 0.12204,
+        "corruption_metadata": {
+            "evidence_id": "table_4",
+            "severity": "extreme",
+            "original_value": "426.6",
+            "corrupted_value": "4266.0",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "HUM/2017/page_118.pdf-2",
+        "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "gold_answer": "1.19",
+        "gold_numeric_answer": 1.18519,
+        "corruption_metadata": null
+    },
+    {
+        "id": "HUM/2017/page_118.pdf-2",
+        "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 64.64 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "gold_answer": "1.19",
+        "gold_numeric_answer": 1.18519,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "subtle",
+            "original_value": "64",
+            "corrupted_value": "64.64",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "HUM/2017/page_118.pdf-2",
+        "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 70.4 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "gold_answer": "1.19",
+        "gold_numeric_answer": 1.18519,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "moderate",
+            "original_value": "64",
+            "corrupted_value": "70.40",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "HUM/2017/page_118.pdf-2",
+        "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 640 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "verification_evidence": {
+            "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+            "table_3": "the 2019 of ( in millions ) is 54 ;"
+        },
+        "gold_answer": "1.19",
+        "gold_numeric_answer": 1.18519,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "extreme",
+            "original_value": "64",
+            "corrupted_value": "640",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "STT/2011/page_69.pdf-2",
+        "question": "what is the approximate total number of workforce before the restructuring program?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "verification_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "gold_answer": "28000",
+        "gold_numeric_answer": 28000.0,
+        "corruption_metadata": null
+    },
+    {
+        "id": "STT/2011/page_69.pdf-2",
+        "question": "what is the approximate total number of workforce before the restructuring program?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1414 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "verification_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "gold_answer": "28000",
+        "gold_numeric_answer": 28000.0,
+        "corruption_metadata": {
+            "evidence_id": "text_9",
+            "severity": "subtle",
+            "original_value": "1400",
+            "corrupted_value": "1414.00",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "STT/2011/page_69.pdf-2",
+        "question": "what is the approximate total number of workforce before the restructuring program?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1540 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "verification_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "gold_answer": "28000",
+        "gold_numeric_answer": 28000.0,
+        "corruption_metadata": {
+            "evidence_id": "text_9",
+            "severity": "moderate",
+            "original_value": "1400",
+            "corrupted_value": "1540.00",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "STT/2011/page_69.pdf-2",
+        "question": "what is the approximate total number of workforce before the restructuring program?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 14000 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "verification_evidence": {
+            "text_9": "in 2010 , in connection with the program , we initiated the involuntary termination of 1400 employees , or approximately 5% ( 5 % ) of our global workforce , which was substantially complete at the end of 2011 ."
+        },
+        "gold_answer": "28000",
+        "gold_numeric_answer": 28000.0,
+        "corruption_metadata": {
+            "evidence_id": "text_9",
+            "severity": "extreme",
+            "original_value": "1400",
+            "corrupted_value": "14000",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "BKNG/2016/page_33.pdf-3",
+        "question": "what was the difference in percentage change in priceline group and the s&p 500 index for the five year period ended 2016?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 313.45 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "verification_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 313.45 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "gold_answer": "115.27%",
+        "gold_numeric_answer": 1.1527,
+        "corruption_metadata": null
+    },
+    {
+        "id": "BKNG/2016/page_33.pdf-3",
+        "question": "what was the difference in percentage change in priceline group and the s&p 500 index for the five year period ended 2016?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 316.5845 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "verification_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 313.45 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "gold_answer": "115.27%",
+        "gold_numeric_answer": 1.1527,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "subtle",
+            "original_value": "313.45",
+            "corrupted_value": "316.5845",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "BKNG/2016/page_33.pdf-3",
+        "question": "what was the difference in percentage change in priceline group and the s&p 500 index for the five year period ended 2016?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 344.795 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "verification_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 313.45 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "gold_answer": "115.27%",
+        "gold_numeric_answer": 1.1527,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "moderate",
+            "original_value": "313.45",
+            "corrupted_value": "344.7950",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "BKNG/2016/page_33.pdf-3",
+        "question": "what was the difference in percentage change in priceline group and the s&p 500 index for the five year period ended 2016?",
+        "complexity": "hard",
+        "num_operations": 5,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 3134.5 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "verification_evidence": {
+            "table_1": "measurement pointdecember 31 the 2011 of the priceline group inc . is 100.00 ; the 2011 of nasdaqcomposite index is 100.00 ; the 2011 of s&p 500index is 100.00 ; the 2011 of rdg internetcomposite is 100.00 ;",
+            "table_6": "measurement pointdecember 31 the 2016 of the priceline group inc . is 313.45 ; the 2016 of nasdaqcomposite index is 216.54 ; the 2016 of s&p 500index is 198.18 ; the 2016 of rdg internetcomposite is 277.56 ;"
+        },
+        "gold_answer": "115.27%",
+        "gold_numeric_answer": 1.1527,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "extreme",
+            "original_value": "313.45",
+            "corrupted_value": "3134.50",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "DRE/2008/page_46.pdf-3",
+        "question": "what was the average basic net income available for common shareholders from 2006 to 2008 in millions",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ;"
+        },
+        "gold_answer": "139801",
+        "gold_numeric_answer": 209703.0,
+        "corruption_metadata": null
+    },
+    {
+        "id": "DRE/2008/page_46.pdf-3",
+        "question": "what was the average basic net income available for common shareholders from 2006 to 2008 in millions",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 146545.95 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ;"
+        },
+        "gold_answer": "139801",
+        "gold_numeric_answer": 209703.0,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "subtle",
+            "original_value": "145095",
+            "corrupted_value": "146545.95",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "DRE/2008/page_46.pdf-3",
+        "question": "what was the average basic net income available for common shareholders from 2006 to 2008 in millions",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 159604.5 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ;"
+        },
+        "gold_answer": "139801",
+        "gold_numeric_answer": 209703.0,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "moderate",
+            "original_value": "145095",
+            "corrupted_value": "159604.50",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "DRE/2008/page_46.pdf-3",
+        "question": "what was the average basic net income available for common shareholders from 2006 to 2008 in millions",
+        "complexity": "hard",
+        "num_operations": 4,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 1450950 ;"
+        },
+        "verification_evidence": {
+            "table_1": "the basic net income available for common shareholders of 2008 is $ 56616 ; the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ;"
+        },
+        "gold_answer": "139801",
+        "gold_numeric_answer": 209703.0,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "extreme",
+            "original_value": "145095",
+            "corrupted_value": "1450950",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AON/2007/page_188.pdf-4",
+        "question": "what is the difference between the additions for tax positions of prior years and the current year , in millions?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "verification_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "gold_answer": "20",
+        "gold_numeric_answer": 20.0,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AON/2007/page_188.pdf-4",
+        "question": "what is the difference between the additions for tax positions of prior years and the current year , in millions?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4.04 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "verification_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "gold_answer": "20",
+        "gold_numeric_answer": 20.0,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "subtle",
+            "original_value": "4",
+            "corrupted_value": "4.04",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AON/2007/page_188.pdf-4",
+        "question": "what is the difference between the additions for tax positions of prior years and the current year , in millions?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4.4 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "verification_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "gold_answer": "20",
+        "gold_numeric_answer": 20.0,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "moderate",
+            "original_value": "4",
+            "corrupted_value": "4.40",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AON/2007/page_188.pdf-4",
+        "question": "what is the difference between the additions for tax positions of prior years and the current year , in millions?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 40 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "verification_evidence": {
+            "table_1": "balance at january 1 2007 the additions based on tax positions related to the current year of $ 53 is 4 ;",
+            "table_2": "balance at january 1 2007 the additions for tax positions of prior years of $ 53 is 24 ;"
+        },
+        "gold_answer": "20",
+        "gold_numeric_answer": 20.0,
+        "corruption_metadata": {
+            "evidence_id": "table_1",
+            "severity": "extreme",
+            "original_value": "4",
+            "corrupted_value": "40",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "GPN/2013/page_92.pdf-3",
+        "question": "what portion of the future minimum lease payments are due in the next 12 months?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 11057 is $ 57096 ;"
+        },
+        "verification_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 11057 is $ 57096 ;"
+        },
+        "gold_answer": "19.4%",
+        "gold_numeric_answer": 0.19366,
+        "corruption_metadata": null
+    },
+    {
+        "id": "GPN/2013/page_92.pdf-3",
+        "question": "what portion of the future minimum lease payments are due in the next 12 months?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 11167.57 is $ 57096 ;"
+        },
+        "verification_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 11057 is $ 57096 ;"
+        },
+        "gold_answer": "19.4%",
+        "gold_numeric_answer": 0.19366,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "subtle",
+            "original_value": "11057",
+            "corrupted_value": "11167.57",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "GPN/2013/page_92.pdf-3",
+        "question": "what portion of the future minimum lease payments are due in the next 12 months?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 12162.7 is $ 57096 ;"
+        },
+        "verification_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 11057 is $ 57096 ;"
+        },
+        "gold_answer": "19.4%",
+        "gold_numeric_answer": 0.19366,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "moderate",
+            "original_value": "11057",
+            "corrupted_value": "12162.70",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "GPN/2013/page_92.pdf-3",
+        "question": "what portion of the future minimum lease payments are due in the next 12 months?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 110570 is $ 57096 ;"
+        },
+        "verification_evidence": {
+            "table_6": "2014 the total future minimum lease payments of $ 11057 is $ 57096 ;"
+        },
+        "gold_answer": "19.4%",
+        "gold_numeric_answer": 0.19366,
+        "corruption_metadata": {
+            "evidence_id": "table_6",
+            "severity": "extreme",
+            "original_value": "11057",
+            "corrupted_value": "110570",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "AWK/2014/page_121.pdf-4",
+        "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+        },
+        "verification_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+        },
+        "gold_answer": "1.2%",
+        "gold_numeric_answer": 0.01197,
+        "corruption_metadata": null
+    },
+    {
+        "id": "AWK/2014/page_121.pdf-4",
+        "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6562.98 and $ 6323 , respectively ."
+        },
+        "verification_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+        },
+        "gold_answer": "1.2%",
+        "gold_numeric_answer": 0.01197,
+        "corruption_metadata": {
+            "evidence_id": "text_8",
+            "severity": "subtle",
+            "original_value": "6498",
+            "corrupted_value": "6562.98",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "AWK/2014/page_121.pdf-4",
+        "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 7147.8 and $ 6323 , respectively ."
+        },
+        "verification_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+        },
+        "gold_answer": "1.2%",
+        "gold_numeric_answer": 0.01197,
+        "corruption_metadata": {
+            "evidence_id": "text_8",
+            "severity": "moderate",
+            "original_value": "6498",
+            "corrupted_value": "7147.80",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "AWK/2014/page_121.pdf-4",
+        "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+        "complexity": "easy",
+        "num_operations": 1,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 64980 and $ 6323 , respectively ."
+        },
+        "verification_evidence": {
+            "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+            "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+        },
+        "gold_answer": "1.2%",
+        "gold_numeric_answer": 0.01197,
+        "corruption_metadata": {
+            "evidence_id": "text_8",
+            "severity": "extreme",
+            "original_value": "6498",
+            "corrupted_value": "64980",
+            "relative_error": "9"
+        }
+    },
+    {
+        "id": "GS/2012/page_142.pdf-3",
+        "question": "what was the percentage change in collateral posted between 2011 and 2012?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "clean",
+        "retrieval_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 24296 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "verification_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 24296 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "gold_answer": "-16%",
+        "gold_numeric_answer": -0.16226,
+        "corruption_metadata": null
+    },
+    {
+        "id": "GS/2012/page_142.pdf-3",
+        "question": "what was the percentage change in collateral posted between 2011 and 2012?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "subtle",
+        "retrieval_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 24538.96 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "verification_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 24296 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "gold_answer": "-16%",
+        "gold_numeric_answer": -0.16226,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "subtle",
+            "original_value": "24296",
+            "corrupted_value": "24538.96",
+            "relative_error": "0.01"
+        }
+    },
+    {
+        "id": "GS/2012/page_142.pdf-3",
+        "question": "what was the percentage change in collateral posted between 2011 and 2012?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "moderate",
+        "retrieval_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 26725.6 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "verification_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 24296 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "gold_answer": "-16%",
+        "gold_numeric_answer": -0.16226,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "moderate",
+            "original_value": "24296",
+            "corrupted_value": "26725.60",
+            "relative_error": "0.10"
+        }
+    },
+    {
+        "id": "GS/2012/page_142.pdf-3",
+        "question": "what was the percentage change in collateral posted between 2011 and 2012?",
+        "complexity": "medium",
+        "num_operations": 2,
+        "severity": "extreme",
+        "retrieval_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 242960 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "verification_evidence": {
+            "table_2": "in millions the collateral posted of as of december 2012 is 24296 ; the collateral posted of as of december 2011 is 29002 ;"
+        },
+        "gold_answer": "-16%",
+        "gold_numeric_answer": -0.16226,
+        "corruption_metadata": {
+            "evidence_id": "table_2",
+            "severity": "extreme",
+            "original_value": "24296",
+            "corrupted_value": "242960",
+            "relative_error": "9"
+        }
+    }
+]

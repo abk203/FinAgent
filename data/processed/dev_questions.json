@@ -1,0 +1,118 @@
+[
+    {
+        "id": "ETFC/2014/page_26.pdf-1",
+        "question": "what was the percent of the return on the e*trade financial corporation common stock from 2009 to 2014",
+        "evidence": {
+            "table_1": "the e*trade financial corporation of 12/09 is 100.00 ; the e*trade financial corporation of 12/10 is 90.91 ; the e*trade financial corporation of 12/11 is 45.23 ; the e*trade financial corporation of 12/12 is 50.85 ; the e*trade financial corporation of 12/13 is 111.59 ; the e*trade financial corporation of 12/14 is 137.81 ;"
+        },
+        "gold_answer": "37.81%",
+        "gold_numeric_answer": 0.3781,
+        "program": "subtract(137.81, const_100), divide(#0, const_100)",
+        "num_operations": 2,
+        "complexity": "medium"
+    },
+    {
+        "id": "LLY/2018/page_63.pdf-1",
+        "question": "what was the percentage change in inventories between 2017 and 2018?",
+        "evidence": {
+            "table_6": "the inventories of 2018 is $ 4111.8 ; the inventories of 2017 is $ 4458.3 ;"
+        },
+        "gold_answer": "-8%",
+        "gold_numeric_answer": -0.07772,
+        "program": "subtract(4111.8, 4458.3), divide(#0, 4458.3)",
+        "num_operations": 2,
+        "complexity": "medium"
+    },
+    {
+        "id": "LMT/2015/page_56.pdf-2",
+        "question": "what was average net sales for space systems in millions from 2013 to 2015?",
+        "evidence": {
+            "table_1": "the net sales of 2015 is $ 9105 ; the net sales of 2014 is $ 9202 ; the net sales of 2013 is $ 9288 ;"
+        },
+        "gold_answer": "9198",
+        "gold_numeric_answer": 9198.33333,
+        "program": "table_average(net sales, none)",
+        "num_operations": 1,
+        "complexity": "easy"
+    },
+    {
+        "id": "ETR/2002/page_86.pdf-1",
+        "question": "what is the percent change in annual long-term debt maturities ( excluding lease obligations ) and annual cash sinking fund requirements for debt outstanding from 2005 to 2004?",
+        "evidence": {
+            "table_1": "2003 the 2004 of $ 1150786 is $ 925005 ;",
+            "table_2": "2003 the 2005 of $ 1150786 is $ 540372 ;",
+            "text_6": "the annual long-term debt maturities ( excluding lease obligations ) and annual cash sinking fund requirements for debt outstanding as of december 31 , 2002 , for the next five years are as follows ( in thousands ) : ."
+        },
+        "gold_answer": "71.2%",
+        "gold_numeric_answer": 0.71179,
+        "program": "subtract(925005, 540372), divide(#0, 540372)",
+        "num_operations": 2,
+        "complexity": "medium"
+    },
+    {
+        "id": "ZBH/2003/page_40.pdf-1",
+        "question": "what was the difference in operating profit for the americas as a percentage of net sales between 2001 and 2003?",
+        "evidence": {
+            "table_1": "year ended december 31 , the americas of 2003 is 51.2% ( 51.2 % ) ; the americas of 2002 is 48.3% ( 48.3 % ) ; the americas of 2001 is 47.4% ( 47.4 % ) ;"
+        },
+        "gold_answer": "3.8%",
+        "gold_numeric_answer": 3.8,
+        "program": "subtract(51.2, 47.4)",
+        "num_operations": 1,
+        "complexity": "easy"
+    },
+    {
+        "id": "ALXN/2007/page_104.pdf-1",
+        "question": "what is the average future minimum annual rental payment for the next five years?",
+        "evidence": {
+            "table_1": "2008 the 2009 of $ 4935 is 3144 ;",
+            "table_2": "2008 the 2010 of $ 4935 is 3160 ;",
+            "table_3": "2008 the 2011 of $ 4935 is 3200 ;",
+            "table_4": "2008 the 2012 of $ 4935 is 2768 ;",
+            "text_1": "notes to consolidated financial statements 2014 ( continued ) for the years ended december 31 , 2007 and 2006 , five month period ended december 31 , 2005 , and year ended july 31 , 2005 ( amounts in thousands , except share and per share amounts ) aggregate future minimum annual rental payments for the next five years and thereafter under non-cancellable operating leases ( including facilities and equipment ) as of december 31 , 2007 are: .",
+            "table_5": "2008 the thereafter of $ 4935 is 9934 ;"
+        },
+        "gold_answer": "4441",
+        "gold_numeric_answer": 4441.2,
+        "program": "add(3144, 3160), add(#0, 3200), add(#1, 2768), add(#2, 9934), divide(#3, const_5)",
+        "num_operations": 5,
+        "complexity": "hard"
+    },
+    {
+        "id": "IP/2005/page_19.pdf-3",
+        "question": "what was the average industry segment operating profits from 2003 to 2005",
+        "evidence": {
+            "table_1": "in millions the industry segment operating profits of 2005 is $ 1923 ; the industry segment operating profits of 2004 is $ 2040 ; the industry segment operating profits of 2003 is $ 1734 ;"
+        },
+        "gold_answer": "1899",
+        "gold_numeric_answer": 2850.0,
+        "program": "add(1923, 2040), add(1734, #0), add(#1, const_3), divide(#2, const_2)",
+        "num_operations": 4,
+        "complexity": "hard"
+    },
+    {
+        "id": "GIS/2019/page_37.pdf-2",
+        "question": "in 2019 what was the percent of the total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2020",
+        "evidence": {
+            "table_1": "in millions the long-term debt ( a ) of payments due by fiscal year total is $ 13093.0 ; the long-term debt ( a ) of payments due by fiscal year 2020 is $ 1396.3 ; the long-term debt ( a ) of payments due by fiscal year 2021 -22 is $ 3338.4 ; the long-term debt ( a ) of payments due by fiscal year 2023 -24 is $ 2810.2 ; the long-term debt ( a ) of payments due by fiscal year 2025 and thereafter is $ 5548.1 ;"
+        },
+        "gold_answer": "10.7%",
+        "gold_numeric_answer": 0.10664,
+        "program": "divide(1396.3, 13093.0)",
+        "num_operations": 1,
+        "complexity": "easy"
+    },
+    {
+        "id": "PPG/2011/page_70.pdf-2",
+        "question": "what was the increase for the maximum company match on january 1 , 2011?",
+        "evidence": {
+            "text_16": "effective july 1 , 2010 , the company match was reinstated at 50% ( 50 % ) on the first 6% ( 6 % ) of compensation contributed for most employees eligible for the company-matching contribution feature .",
+            "text_18": "on january 1 , 2011 , the company match was increased to 75% ( 75 % ) on the first 6% ( 6 % ) of compensation contributed by these eligible employees ."
+        },
+        "gold_answer": "1%",
+        "gold_numeric_answer": 0.015,
+        "program": "multiply(50%, 6%), multiply(75%, 6%), subtract(#1, #0)",
+        "num_operations": 3,
+        "complexity": "hard"
+    }
+]
