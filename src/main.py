@@ -6,10 +6,6 @@ Open this file in VS Code and press Run (or F5). It will:
   3. run each system in SYSTEMS on the questions (same model for all),
   4. print a short summary per system and a side-by-side comparison.
 
-Edit the settings below to choose the backend, systems and how many questions to run.
-For Gemini, put your free AI Studio key in a file named .env in the FinAgent folder:
-    GEMINI_API_KEY=...
-(.env is in .gitignore, so it is never committed.)
 """
 
 import json
