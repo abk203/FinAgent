@@ -41,14 +41,21 @@ def format_evidence(evidence):
     """Render record["retrieval_evidence"] as text. Adjust to its actual shape."""
     if isinstance(evidence, str):
         return evidence
+    if isinstance(evidence, dict):                 # {"text_4": "...", "table_5": "..."}
+        items = [(str(k), v) for k, v in evidence.items()]
+    else:                                          # list of strings / dicts
+        items = [(None, v) for v in evidence or []]
     parts = []
-    for item in evidence or []:
+    for label, item in items:
         if isinstance(item, str):
-            parts.append(item)
+            text = item
         elif isinstance(item, dict):
-            parts.append(str(item.get("text") or item.get("content") or json.dumps(item)))
+            text = str(item.get("text") or item.get("content") or json.dumps(item))
+        elif isinstance(item, (list, tuple)):
+            text = "\n".join(str(x) for x in item)
         else:
-            parts.append(str(item))
+            text = str(item)
+        parts.append(f"[{label}] {text}" if label else text)
     return "\n".join(parts)
 
 
