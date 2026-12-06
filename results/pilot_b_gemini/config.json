@@ -1,0 +1,77 @@
+{
+  "system": "B",
+  "backend": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "reasoning_effort": "model default",
+  "min_interval_s": 4.0,
+  "max_turns": 12,
+  "retrieval_top_k": 5,
+  "system_prompt": "You are a financial analyst answering a question about one company's annual financial report.\n\nYou do not have the report in front of you. Use the search_financial_report tool to retrieve the passages and table rows you need. Base your answer only on figures that come from the retrieved evidence.\n\nThe report excerpts are short, and table rows are written as sentences (for example \"the total of 2002 is $ 22258 ;\" means the 2002 column of the total row is 22258). One search usually returns everything available, so work with what it returns rather than searching repeatedly with different words.\n\nUse the calculator tool for every arithmetic step instead of computing in your head. Keep full precision in intermediate steps.\n\nWhen you have the result, call submit_answer exactly once:\n- If the question asks for a percentage, percent change, growth rate or share, give the answer in percent units (e.g. 37.81 for 37.81%) and set is_percentage to true.\n- Otherwise give the number in the units the question implies (e.g. millions if the report states figures in millions) and set is_percentage to false.\n- Do not round more than the calculator result requires.",
+  "tools": [
+    {
+      "name": "search_financial_report",
+      "description": "Search the company's financial report (text passages and table rows) that this question is about. Returns the most relevant passages, each tagged with its source id, e.g. [table_1] or [text_4]. Use specific keywords such as the line item, metric and year.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keywords describing the figures you need."
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "calculator",
+      "description": "Evaluate an arithmetic expression and return the exact result. Supports + - * / ** and parentheses, plus abs(), round(), min(), max(), sqrt(). Write plain numbers without thousands separators or units, e.g. (137.81 - 100) / 100.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string",
+            "description": "The arithmetic expression to evaluate."
+          }
+        },
+        "required": [
+          "expression"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "submit_answer",
+      "description": "Submit your final numeric answer. Call this exactly once, after you have retrieved the figures and done the calculations.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "type": "number",
+            "description": "The final numeric answer. If the question asks for a percentage, give it in percent units (37.81 for 37.81%)."
+          },
+          "is_percentage": {
+            "type": "boolean",
+            "description": "True if `answer` is expressed in percent."
+          },
+          "explanation": {
+            "type": "string",
+            "description": "One or two sentences: which figures and formula you used."
+          }
+        },
+        "required": [
+          "answer",
+          "is_percentage",
+          "explanation"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "data": "data/processed/experiment_data.json",
+  "git_commit": "16e80c297b564771e5a572dde0db21a66e6d8d16",
+  "started_at": "2026-12-05T06:30:08.906858+00:00"
+}
