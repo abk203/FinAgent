@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "PPG/2008/page_52.pdf-4",
+    "question": "what was the percentage net change in the accrued liability for unrecognized tax benefits from 2007 to 2008?",
+    "evidence": {
+      "table_9": "( millions ) the balance at december 31 of 2008 is $ 99 ; the balance at december 31 of 2007 is $ 110 ;"
+    },
+    "gold_answer": "-10%",
+    "gold_numeric_answer": -0.1,
+    "program": "subtract(99, 110), divide(#0, 110)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_9",
+      "start": 53,
+      "end": 55,
+      "original_text": "99",
+      "original_value": "99"
+    },
+    "batch": 1
+  },
+  {
+    "id": "GS/2017/page_86.pdf-2",
+    "question": "in millions for the fourth quarters of 2017 and 2016 , what was the total tier 1 capital?",
+    "evidence": {
+      "table_1": "$ in millions the tier 1 capital of for the three months ended or as of december 2017 is $ 78227 ; the tier 1 capital of for the three months ended or as of december 2016 is $ 81808 ;"
+    },
+    "gold_answer": "160032",
+    "gold_numeric_answer": 160035.0,
+    "program": "add(78227, 81808)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 176,
+      "end": 181,
+      "original_text": "81808",
+      "original_value": "81808"
+    },
+    "batch": 1
+  },
+  {
+    "id": "CME/2010/page_91.pdf-2",
+    "question": "what percentage of total other current assets is represented by",
+    "evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;",
+      "table_10": "( in millions ) the total of 2010 is $ 146.1 ; the total of 2009 is $ 165.6 ;",
+      "table_4": "( in millions ) the forward contract receivable ( note 20 ) of 2010 is 11.8 ; the forward contract receivable ( note 20 ) of 2009 is 27.3 ;"
+    },
+    "gold_answer": "8%",
+    "gold_numeric_answer": 0.08077,
+    "program": "divide(11.8, 146.1)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_10",
+      "start": 39,
+      "end": 44,
+      "original_text": "146.1",
+      "original_value": "146.1"
+    },
+    "batch": 1
+  },
+  {
+    "id": "LMT/2014/page_91.pdf-2",
+    "question": "what was the average employee contributions from 2012 to 2014",
+    "evidence": {
+      "text_24": "our contributions were $ 385 million in 2014 , $ 383 million in 2013 and $ 380 million in 2012 , the majority of which were funded in our common stock ."
+    },
+    "gold_answer": "382.7",
+    "gold_numeric_answer": 382.66667,
+    "program": "add(385, 383), add(#0, 380), divide(#1, const_3)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_24",
+      "start": 49,
+      "end": 52,
+      "original_text": "383",
+      "original_value": "383"
+    },
+    "batch": 1
+  },
+  {
+    "id": "AAPL/2006/page_100.pdf-1",
+    "question": "what was the 2006 tax expense?",
+    "evidence": {
+      "table_7": "the provision for income taxes of 2006 is $ 829 ; the provision for income taxes of 2005 as restated ( 1 ) is $ 480 ; the provision for income taxes of 2004 as restated ( 1 ) is $ 104 ;",
+      "table_8": "the effective tax rate of 2006 is 29% ( 29 % ) ; the effective tax rate of 2005 as restated ( 1 ) is 27% ( 27 % ) ; the effective tax rate of 2004 as restated ( 1 ) is 28% ( 28 % ) ;"
+    },
+    "gold_answer": "$ 240.41",
+    "gold_numeric_answer": 240.41,
+    "program": "multiply(829, 29%)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_7",
+      "start": 44,
+      "end": 47,
+      "original_text": "829",
+      "original_value": "829"
+    },
+    "batch": 1
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-2",
+    "question": "what portion of the total 2015 restructuring programs is related to facility closer costs?",
+    "evidence": {
+      "table_1": "( dollars in thousands ) the 2015 restructuring programs of 2015 termination benefits is $ 5009 ; the 2015 restructuring programs of 2015 facility closure costs is $ 231 ; the 2015 restructuring programs of 2015 contract termination costs is $ 1000 ; the 2015 restructuring programs of 2015 other exit costs is $ 64 ; the 2015 restructuring programs of 2015 total is $ 6304 ;"
+    },
+    "gold_answer": "3.7%",
+    "gold_numeric_answer": 0.03664,
+    "program": "divide(231, 6304)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 369,
+      "end": 373,
+      "original_text": "6304",
+      "original_value": "6304"
+    },
+    "batch": 1
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-4",
+    "question": "what is the unfavorable impact in the operating expense in 2012 resulting from a stronger u.s . dollar?",
+    "evidence": {
+      "text_2": "revenue included $ 100.8 million and operating income included $ 9.0 million of unfavorable foreign currency impact during 2012 resulting from a stronger u.s ."
+    },
+    "gold_answer": "91.8",
+    "gold_numeric_answer": 91.8,
+    "program": "subtract(100.8, 9.0)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_2",
+      "start": 65,
+      "end": 68,
+      "original_text": "9.0",
+      "original_value": "9.0"
+    },
+    "batch": 1
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-3",
+    "question": "what is the net change of the total fair value balance of non-vested shares during 2013?",
+    "evidence": {
+      "table_5": "the non-vested at may 31 2012 of shares is 941 ; the non-vested at may 31 2012 of weighted averagegrant-datefair value is 44 ;",
+      "table_9": "the non-vested at may 31 2013 of shares is 1096 ; the non-vested at may 31 2013 of weighted averagegrant-datefair value is $ 44 ;"
+    },
+    "gold_answer": "6820",
+    "gold_numeric_answer": 6820.0,
+    "program": "multiply(941, 44), multiply(1096, 44), subtract(#1, #0)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_9",
+      "start": 43,
+      "end": 47,
+      "original_text": "1096",
+      "original_value": "1096"
+    },
+    "batch": 1
+  },
+  {
+    "id": "GS/2013/page_149.pdf-2",
+    "question": "what was the percentage change in collateral posted from 2012 to 2013?",
+    "evidence": {
+      "table_2": "in millions the collateral posted of as of december 2013 is 18178 ; the collateral posted of as of december 2012 is 24296 ;"
+    },
+    "gold_answer": "-25%",
+    "gold_numeric_answer": -0.25181,
+    "program": "subtract(18178, 24296), divide(#0, 24296)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_2",
+      "start": 116,
+      "end": 121,
+      "original_text": "24296",
+      "original_value": "24296"
+    },
+    "batch": 1
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-3",
+    "question": "by what percentage did the potential maximum exposure decrease by the end of 2012?",
+    "evidence": {
+      "text_24": "the potential maximum exposure under the loss share arrangements was $ 3.9 billion at december 31 , 2012 and $ 4.0 billion at december 31 , 2011 ."
+    },
+    "gold_answer": "2.5%",
+    "gold_numeric_answer": 2.5,
+    "program": "subtract(const_4, 3.9), divide(#0, const_4), multiply(#1, const_100)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_24",
+      "start": 71,
+      "end": 74,
+      "original_text": "3.9",
+      "original_value": "3.9"
+    },
+    "batch": 1
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-1",
+    "question": "what portion of the redemption amount of 6.25% ( 6.25 % ) notes was in accrued interest?",
+    "evidence": {
+      "table_8": "2004 the accreted value of the related warrants of $ 73684 is -44247 ( 44247 ) ;",
+      "text_8": "the total aggregate redemption price was $ 221.9 million , including $ 4.8 million in accrued interest ."
+    },
+    "gold_answer": "2.2%",
+    "gold_numeric_answer": 0.02163,
+    "program": "divide(4.8, 221.9)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_8",
+      "start": 71,
+      "end": 74,
+      "original_text": "4.8",
+      "original_value": "4.8"
+    },
+    "batch": 1
+  },
+  {
+    "id": "FIS/2016/page_9.pdf-2",
+    "question": "what is the growth rate for the ifs segment in 2016?",
+    "evidence": {
+      "table_1": "the ifs of 2016 is $ 4566 ; the ifs of 2015 is $ 3846 ; the ifs of 2014 is $ 3679 ;"
+    },
+    "gold_answer": "18.7%",
+    "gold_numeric_answer": 0.18721,
+    "program": "subtract(4566, 3846), divide(#0, 3846)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 21,
+      "end": 25,
+      "original_text": "4566",
+      "original_value": "4566"
+    },
+    "batch": 1
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-4",
+    "question": "the five year total return for the period ending 12/31/2012 on ball corporation stock was how much greater than the same return on the dj us containers & packaging index?",
+    "evidence": {
+      "table_1": "the ball corporation of 12/31/2007 is $ 100.00 ; the ball corporation of 12/31/2008 is $ 93.28 ; the ball corporation of 12/31/2009 is $ 117.01 ; the ball corporation of 12/31/2010 is $ 155.14 ; the ball corporation of 12/31/2011 is $ 164.09 ; the ball corporation of 12/31/2012 is $ 207.62 ;",
+      "table_2": "the dj us containers & packaging of 12/31/2007 is $ 100.00 ; the dj us containers & packaging of 12/31/2008 is $ 61.55 ; the dj us containers & packaging of 12/31/2009 is $ 84.76 ; the dj us containers & packaging of 12/31/2010 is $ 97.78 ; the dj us containers & packaging of 12/31/2011 is $ 96.27 ; the dj us containers & packaging of 12/31/2012 is $ 107.76 ;",
+      "table_3": "the s&p 500 of 12/31/2007 is $ 100.00 ; the s&p 500 of 12/31/2008 is $ 61.51 ; the s&p 500 of 12/31/2009 is $ 75.94 ; the s&p 500 of 12/31/2010 is $ 85.65 ; the s&p 500 of 12/31/2011 is $ 85.65 ; the s&p 500 of 12/31/2012 is $ 97.13 ;"
+    },
+    "gold_answer": "110.49",
+    "gold_numeric_answer": 110.49,
+    "program": "subtract(207.62, 97.13)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 284,
+      "end": 290,
+      "original_text": "207.62",
+      "original_value": "207.62"
+    },
+    "batch": 1
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-4",
+    "question": "what is the total equity in 2009 , in millions of dollars?",
+    "evidence": {
+      "table_1": "year ended december 31 ( in millions ) the trading assets 2013 debt and equity instruments of 2009 is $ 318063 ; the trading assets 2013 debt and equity instruments of 2008 is $ 384102 ; the trading assets 2013 debt and equity instruments of 2007 is $ 381415 ;",
+      "table_2": "year ended december 31 ( in millions ) the trading assets 2013 derivative receivables of 2009 is 110457 ; the trading assets 2013 derivative receivables of 2008 is 121417 ; the trading assets 2013 derivative receivables of 2007 is 65439 ;",
+      "table_3": "year ended december 31 ( in millions ) the trading liabilities 2013 debt and equityinstruments ( a ) of 2009 is $ 60224 ; the trading liabilities 2013 debt and equityinstruments ( a ) of 2008 is $ 78841 ; the trading liabilities 2013 debt and equityinstruments ( a ) of 2007 is $ 94737 ;",
+      "table_4": "year ended december 31 ( in millions ) the trading liabilities 2013 derivative payables of 2009 is 77901 ; the trading liabilities 2013 derivative payables of 2008 is 93200 ; the trading liabilities 2013 derivative payables of 2007 is 65198 ;"
+    },
+    "gold_answer": "290395",
+    "gold_numeric_answer": 290395.0,
+    "program": "add(318063, 110457), add(60224, 77901), subtract(#0, #1)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_3",
+      "start": 114,
+      "end": 119,
+      "original_text": "60224",
+      "original_value": "60224"
+    },
+    "batch": 1
+  },
+  {
+    "id": "PKG/2002/page_52.pdf-1",
+    "question": "what is the total value of the balance of options as of january 1 , 2000 , in millions?",
+    "evidence": {
+      "table_1": "the balance january 1 2000 of options is 6569200 ; the balance january 1 2000 of weighted-average exercise price is $ 4.55 ;"
+    },
+    "gold_answer": "29.9",
+    "gold_numeric_answer": 29.88986,
+    "program": "multiply(6569200, 4.55), divide(#0, const_1000000)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 118,
+      "end": 122,
+      "original_text": "4.55",
+      "original_value": "4.55"
+    },
+    "batch": 1
+  },
+  {
+    "id": "DRE/2007/page_56.pdf-3",
+    "question": "what was the average basic net income available for common shareholders from 2005 to 2007",
+    "evidence": {
+      "table_1": "the basic net income available for common shareholders of 2007 is $ 217692 ; the basic net income available for common shareholders of 2006 is $ 145095 ; the basic net income available for common shareholders of 2005 is $ 309183 ;"
+    },
+    "gold_answer": "223990",
+    "gold_numeric_answer": 223990.0,
+    "program": "add(217692, 145095), add(309183, #0), divide(#1, const_3)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 68,
+      "end": 74,
+      "original_text": "217692",
+      "original_value": "217692"
+    },
+    "batch": 1
+  },
+  {
+    "id": "IP/2006/page_38.pdf-1",
+    "question": "what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2006 due in 2007 is attributable to total debt repayments?",
+    "evidence": {
+      "table_1": "in millions the total debt ( a ) of 2007 is $ 692 ; the total debt ( a ) of 2008 is $ 129 ; the total debt ( a ) of 2009 is $ 1143 ; the total debt ( a ) of 2010 is $ 1198 ; the total debt ( a ) of 2011 is $ 381 ; the total debt ( a ) of thereafter is $ 3680 ;",
+      "table_4": "in millions the total of 2007 is $ 3165 ; the total of 2008 is $ 708 ; the total of 2009 is $ 1599 ; the total of 2010 is $ 1624 ; the total of 2011 is $ 764 ; the total of thereafter is $ 5584 ;"
+    },
+    "gold_answer": "22%",
+    "gold_numeric_answer": 0.21864,
+    "program": "divide(692, 3165)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 46,
+      "end": 49,
+      "original_text": "692",
+      "original_value": "692"
+    },
+    "batch": 1
+  },
+  {
+    "id": "CE/2016/page_19.pdf-4",
+    "question": "what was the percentage change in the the research and development costs from 2014 to 2015",
+    "evidence": {
+      "text_5": "research and development expense was $ 78 million , $ 119 million and $ 86 million for the years ended december 31 , 2016 , 2015 and 2014 , respectively ."
+    },
+    "gold_answer": "",
+    "gold_numeric_answer": 59.5,
+    "program": "subtract(119, 86), add(#0, 86), divide(#1, const_2)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_5",
+      "start": 72,
+      "end": 74,
+      "original_text": "86",
+      "original_value": "86"
+    },
+    "batch": 1
+  },
+  {
+    "id": "RSG/2016/page_139.pdf-2",
+    "question": "as of december 31 , 2016 what was the percent of the outstanding authorized purchase capacity of the the october 2015 plan",
+    "evidence": {
+      "text_8": "in october 2015 , our board of directors added $ 900.0 million to the existing share repurchase authorization , which now extends through december 31 , 2017 .",
+      "text_12": "as of december 31 , 2016 , the october 2015 repurchase program had remaining authorized purchase capacity of $ 451.7 million ."
+    },
+    "gold_answer": "50.2%",
+    "gold_numeric_answer": 0.50189,
+    "program": "divide(451.7, 900.0)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_12",
+      "start": 111,
+      "end": 116,
+      "original_text": "451.7",
+      "original_value": "451.7"
+    },
+    "batch": 1
+  },
+  {
+    "id": "GS/2012/page_121.pdf-1",
+    "question": "what is the percentage change in total assets in 2012?",
+    "evidence": {
+      "table_6": "$ in millions the total assets of as of december 2012 is $ 938555 ; the total assets of as of december 2011 is $ 923225 ;"
+    },
+    "gold_answer": "1.7%",
+    "gold_numeric_answer": 0.0166,
+    "program": "subtract(938555, 923225), divide(#0, 923225)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_6",
+      "start": 113,
+      "end": 119,
+      "original_text": "923225",
+      "original_value": "923225"
+    },
+    "batch": 1
+  },
+  {
+    "id": "JPM/2012/page_140.pdf-2",
+    "question": "what was the percentage change in loans retained from 2011 to 2012?",
+    "evidence": {
+      "table_1": "december 31 , ( in millions ) the loans retained of december 31 , 2012 is $ 306222 ; the loans retained of december 31 , 2011 is $ 278395 ; the loans retained of 2012 is $ 1434 ; the loans retained of 2011 is $ 2398 ;"
+    },
+    "gold_answer": "10%",
+    "gold_numeric_answer": 0.09996,
+    "program": "subtract(306222, 278395), divide(#0, 278395)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 76,
+      "end": 82,
+      "original_text": "306222",
+      "original_value": "306222"
+    },
+    "batch": 1
+  },
+  {
+    "id": "WRK/2018/page_107.pdf-4",
+    "question": "what percent would the balance by the end of 2018 increase if the unrecognized tax benefits were included?",
+    "evidence": {
+      "text_0": "westrock company notes to consolidated financial statements fffd ( continued ) a reconciliation of the beginning and ending amount of gross unrecognized tax benefits is as follows ( in millions ) : .",
+      "text_6": "of these balances , as of september 30 , 2018 and 2017 , if we were to prevail on all unrecognized tax benefits recorded , approximately $ 108.7 million and $ 138.0 million , respectively , would benefit the effective tax rate .",
+      "table_9": "the balance at end of fiscal year of 2018 is $ 127.1 ; the balance at end of fiscal year of 2017 is $ 148.9 ; the balance at end of fiscal year of 2016 is $ 166.8 ;"
+    },
+    "gold_answer": "194.1%",
+    "gold_numeric_answer": 1.94099,
+    "program": "add(108.7, 138.0), add(#0, 127.1), subtract(#1, 127.1), divide(#2, 127.1)",
+    "num_operations": 4,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_6",
+      "start": 159,
+      "end": 164,
+      "original_text": "138.0",
+      "original_value": "138.0"
+    },
+    "batch": 1
+  },
+  {
+    "id": "ILMN/2003/page_58.pdf-3",
+    "question": "what was the difference in cumulative total stockholder return percentage for illumina inc . common stock versus the nasdaq pharmaceutical index for the four years end 2003?",
+    "evidence": {
+      "table_1": "the illumina inc . of july 27 2000 is 100.00 ; the illumina inc . of december 29 2000 is 100.39 ; the illumina inc . of december 28 2001 is 71.44 ; the illumina inc . of december 27 2002 is 19.50 ; the illumina inc . of december 26 2003 is 43.81 ;",
+      "table_3": "the nasdaq pharmaceutical index of july 27 2000 is 100.00 ; the nasdaq pharmaceutical index of december 29 2000 is 93.20 ; the nasdaq pharmaceutical index of december 28 2001 is 82.08 ; the nasdaq pharmaceutical index of december 27 2002 is 51.96 ; the nasdaq pharmaceutical index of december 26 2003 is 74.57 ;"
+    },
+    "gold_answer": "-30.76%",
+    "gold_numeric_answer": -30.76,
+    "program": "subtract(43.81, const_100), divide(#0, const_100), subtract(74.57, const_100), divide(#2, const_100), subtract(#0, #2)",
+    "num_operations": 5,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_3",
+      "start": 304,
+      "end": 309,
+      "original_text": "74.57",
+      "original_value": "74.57"
+    },
+    "batch": 1
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-4",
+    "question": "what was the percentage cumulative 5-year total stockholder return for cadence design systems inc . for the period ended 1/3/2015?",
+    "evidence": {
+      "table_1": "the cadence design systems inc . of 1/2/2010 is 100.00 ; the cadence design systems inc . of 1/1/2011 is 137.90 ; the cadence design systems inc . of 12/31/2011 is 173.62 ; the cadence design systems inc . of 12/29/2012 is 224.37 ; the cadence design systems inc . of 12/28/2013 is 232.55 ; the cadence design systems inc . of 1/3/2015 is 314.36 ;"
+    },
+    "gold_answer": "214.36%",
+    "gold_numeric_answer": 2.1436,
+    "program": "subtract(314.36, const_100), divide(#0, const_100)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 339,
+      "end": 345,
+      "original_text": "314.36",
+      "original_value": "314.36"
+    },
+    "batch": 1
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-1",
+    "question": "what is the he company 2019s gross liability at the end of 2013 if including interest and penalties?",
+    "evidence": {
+      "table_6": "balance at january 1 2012 the balance at december 31 2013 of $ 158578 is $ 177947 ;",
+      "text_10": "during the second quarter of 2013 , the company adopted updated income tax guidance , and as a result , reclassified as of december 31 , 2012 $ 74360 of unrecognized tax benefit from other long-term liabilities to deferred income taxes to conform to the current presentation in the accompanying consolidated balance sheets .",
+      "text_11": "the total balance in the table above does not include interest and penalties of $ 242 and $ 260 as of december 31 , 2013 and 2012 , respectively , which is recorded as a component of income tax expense ."
+    },
+    "gold_answer": "$ 178189",
+    "gold_numeric_answer": 178189.0,
+    "program": "add(242, 177947)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_11",
+      "start": 82,
+      "end": 85,
+      "original_text": "242",
+      "original_value": "242"
+    },
+    "batch": 1
+  },
+  {
+    "id": "ADI/2010/page_60.pdf-1",
+    "question": "what is the percentage change in the total notional amount of undesignated hedges from 2009 to 2010?",
+    "evidence": {
+      "text_25": "as of october 30 , 2010 and october 31 , 2009 , the total notional amount of these undesignated hedges was $ 42.1 million and $ 38 million , respectively ."
+    },
+    "gold_answer": "10.8%",
+    "gold_numeric_answer": 0.10789,
+    "program": "subtract(42.1, 38), divide(#0, 38)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "text_25",
+      "start": 109,
+      "end": 113,
+      "original_text": "42.1",
+      "original_value": "42.1"
+    },
+    "batch": 1
+  },
+  {
+    "id": "STT/2006/page_95.pdf-1",
+    "question": "what is the percentage change in total assets in unconsolidated conduits from 2005 to 2006?",
+    "evidence": {
+      "text_1": "at december 31 , 2006 and 2005 , total assets in unconsolidated conduits were $ 25.25 billion and $ 17.90 billion , respectively ."
+    },
+    "gold_answer": "41.1%",
+    "gold_numeric_answer": 0.41061,
+    "program": "subtract(25.25, 17.90), divide(#0, 17.90)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "text_1",
+      "start": 80,
+      "end": 85,
+      "original_text": "25.25",
+      "original_value": "25.25"
+    },
+    "batch": 1
+  },
+  {
+    "id": "AON/2018/page_87.pdf-3",
+    "question": "considering the years 2016-2018 , what is the average liability for uncertain tax positions , in millions?",
+    "evidence": {
+      "text_1": "the company 2019s liability for uncertain tax positions as of december 31 , 2018 , 2017 , and 2016 , includes $ 228 million , $ 219 million , and $ 240 million , respectively , related to amounts that would impact the effective tax rate if recognized ."
+    },
+    "gold_answer": "229",
+    "gold_numeric_answer": 229.0,
+    "program": "add(228, 219), add(240, #0), divide(#1, const_3)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_1",
+      "start": 128,
+      "end": 131,
+      "original_text": "219",
+      "original_value": "219"
+    },
+    "batch": 1
+  },
+  {
+    "id": "ETR/2016/page_150.pdf-2",
+    "question": "relating to the texas securitization bonds , what were the total amounts ( millions ) of the issuance when considering the transaction costs and the related deferred income tax benefits?",
+    "evidence": {
+      "text_15": "entergy texas securitization bonds - hurricane rita in april 2007 the puct issued a financing order authorizing the issuance of securitization bonds to recover $ 353 million of entergy texas 2019s hurricane rita reconstruction costs and up to $ 6 million of transaction costs , offset by $ 32 million of related deferred income tax benefits ."
+    },
+    "gold_answer": "327",
+    "gold_numeric_answer": 327.0,
+    "program": "add(353, 6), subtract(#0, 32)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "text_15",
+      "start": 245,
+      "end": 246,
+      "original_text": "6",
+      "original_value": "6"
+    },
+    "batch": 1
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-3",
+    "question": "what was the difference in percentage cumulative 5-year total stockholder return for cadence design systems inc . and the nasdaq copmosite for the period ended 1/3/2015?",
+    "evidence": {
+      "table_1": "the cadence design systems inc . of 1/2/2010 is 100.00 ; the cadence design systems inc . of 1/1/2011 is 137.90 ; the cadence design systems inc . of 12/31/2011 is 173.62 ; the cadence design systems inc . of 12/29/2012 is 224.37 ; the cadence design systems inc . of 12/28/2013 is 232.55 ; the cadence design systems inc . of 1/3/2015 is 314.36 ;",
+      "table_2": "the nasdaq composite of 1/2/2010 is 100.00 ; the nasdaq composite of 1/1/2011 is 117.61 ; the nasdaq composite of 12/31/2011 is 118.70 ; the nasdaq composite of 12/29/2012 is 139.00 ; the nasdaq composite of 12/28/2013 is 196.83 ; the nasdaq composite of 1/3/2015 is 223.74 ;"
+    },
+    "gold_answer": "90.62%",
+    "gold_numeric_answer": 0.9062,
+    "program": "subtract(314.36, const_100), divide(#0, const_100), subtract(223.74, const_100), divide(#2, const_100), subtract(#1, #3)",
+    "num_operations": 5,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_2",
+      "start": 267,
+      "end": 273,
+      "original_text": "223.74",
+      "original_value": "223.74"
+    },
+    "batch": 1
+  },
+  {
+    "id": "HII/2015/page_121.pdf-3",
+    "question": "what was the total sales as of december 312014 in millions",
+    "evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1717 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "gold_answer": "6957",
+    "gold_numeric_answer": 6957.0,
+    "program": "add(1594, 1719), add(#0, 1717), add(#1, 1927)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 282,
+      "end": 286,
+      "original_text": "1717",
+      "original_value": "1717"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-3",
+    "question": "what was entergy gulf states louisiana 2019s receivables from the money pool from 2008 to 2011 in millions",
+    "evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50131 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "gold_answer": "37079.75",
+    "gold_numeric_answer": 74161.5,
+    "program": "add(23596, 63003), add(50131, #0), add(11589, #1), add(#2, const_4), divide(#3, const_2)",
+    "num_operations": 5,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_2",
+      "start": 63,
+      "end": 68,
+      "original_text": "50131",
+      "original_value": "50131"
+    },
+    "batch": 2
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "question": "what is the percent change in general and administrative expense from 2000 to 2001?",
+    "evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.1 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "gold_answer": "-26.1%",
+    "gold_numeric_answer": -26.06635,
+    "program": "subtract(15.6, 21.1), divide(#0, 21.1), multiply(#1, const_100)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_17",
+      "start": 87,
+      "end": 91,
+      "original_text": "21.1",
+      "original_value": "21.1"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "question": "what was the change in otti between 2011 and 2012 , in millions?",
+    "evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.8 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "gold_answer": "10.6",
+    "gold_numeric_answer": 10.6,
+    "program": "subtract(19.8, 9.2)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 98,
+      "end": 102,
+      "original_text": "19.8",
+      "original_value": "19.8"
+    },
+    "batch": 2
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-1",
+    "question": "what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2008 and 2009?",
+    "evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 627.6 ;"
+    },
+    "gold_answer": "-11%",
+    "gold_numeric_answer": -0.10819,
+    "program": "subtract(559.7, 627.6), divide(#0, 627.6)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 355,
+      "end": 360,
+      "original_text": "627.6",
+      "original_value": "627.6"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-3",
+    "question": "what is the amount of interest applied to the annual long-term debt maturities in 2018?",
+    "evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 760000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "gold_answer": "566808000",
+    "gold_numeric_answer": 56680800.0,
+    "program": "multiply(760000, const_1000), multiply(#0, 7.458%)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 41,
+      "end": 47,
+      "original_text": "760000",
+      "original_value": "760000"
+    },
+    "batch": 2
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-3",
+    "question": "by how much did the low of mktx stock increase from 2011 to march 2012?",
+    "evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.57 ;"
+    },
+    "gold_answer": "19.1%",
+    "gold_numeric_answer": 0.19088,
+    "program": "subtract(29.26, 24.57), divide(#0, 24.57)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_9",
+      "start": 118,
+      "end": 123,
+      "original_text": "24.57",
+      "original_value": "24.57"
+    },
+    "batch": 2
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "question": "what was the average construction in progress impairment from 2004 to 2006 im millions",
+    "evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "gold_answer": "2.63",
+    "gold_numeric_answer": 2.63333,
+    "program": "add(1.0, 2.3), add(#0, 4.6), divide(#1, const_3)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_14",
+      "start": 182,
+      "end": 185,
+      "original_text": "4.6",
+      "original_value": "4.6"
+    },
+    "batch": 2
+  },
+  {
+    "id": "AMT/2007/page_127.pdf-4",
+    "question": "what is the growth rate in the price of shares purchased by employees from 2006 to 2007?",
+    "evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 24.98 and $ 15.32 , respectively ."
+    },
+    "gold_answer": "35.8%",
+    "gold_numeric_answer": 0.35829,
+    "program": "subtract(33.93, 24.98), divide(#0, 24.98)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "text_20",
+      "start": 173,
+      "end": 178,
+      "original_text": "24.98",
+      "original_value": "24.98"
+    },
+    "batch": 2
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-2",
+    "question": "at what price per share did awk repurchase its shares of common stock in 2017?",
+    "evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "gold_answer": "77.1",
+    "gold_numeric_answer": 77.14286,
+    "program": "divide(54, 0.7)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_7",
+      "start": 47,
+      "end": 50,
+      "original_text": "0.7",
+      "original_value": "0.7"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-2",
+    "question": "what portion of the 1999 accrual balance related to restructurings is comprised of canceled contracts?",
+    "evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "gold_answer": "50%",
+    "gold_numeric_answer": 0.5,
+    "program": "divide(0.4, 0.8)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_2",
+      "start": 42,
+      "end": 45,
+      "original_text": "0.8",
+      "original_value": "0.8"
+    },
+    "batch": 2
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "question": "in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?",
+    "evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.86 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "gold_answer": "5.73",
+    "gold_numeric_answer": 5.73,
+    "program": "add(2.86, 2.87)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_21",
+      "start": 21,
+      "end": 25,
+      "original_text": "2.86",
+      "original_value": "2.86"
+    },
+    "batch": 2
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "question": "what portion of the total leased locations are in texas?",
+    "evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "gold_answer": "13.2%",
+    "gold_numeric_answer": 0.13194,
+    "program": "add(63, 81), divide(19, #0)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "text_10",
+      "start": 28,
+      "end": 30,
+      "original_text": "81",
+      "original_value": "81"
+    },
+    "batch": 2
+  },
+  {
+    "id": "DISH/2010/page_117.pdf-2",
+    "question": "what percentage of total minimum lease payments are due in 2015?",
+    "evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 75970 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "gold_answer": "10%",
+    "gold_numeric_answer": 0.09772,
+    "program": "divide(75970, 777443)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_4",
+      "start": 28,
+      "end": 33,
+      "original_text": "75970",
+      "original_value": "75970"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "question": "what is the yearly amortization rate for the purchased technology?",
+    "evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4 ;"
+    },
+    "gold_answer": "25%",
+    "gold_numeric_answer": 25.0,
+    "program": "divide(const_100, 4)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 70,
+      "end": 71,
+      "original_text": "4",
+      "original_value": "4"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "question": "what percent of total contractual obligations was long-term debt?",
+    "evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1127.6 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "gold_answer": "41%",
+    "gold_numeric_answer": 0.41467,
+    "program": "divide(1127.6, 2719.3)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 57,
+      "end": 63,
+      "original_text": "1127.6",
+      "original_value": "1127.6"
+    },
+    "batch": 2
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "question": "what is the percentage increase in total expense from 2017 to 2018?",
+    "evidence": {
+      "table_3": "the total expense of 2018 is $ 156 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "gold_answer": "940%",
+    "gold_numeric_answer": 940.0,
+    "program": "subtract(156, 15), divide(#0, 15), multiply(#1, const_100)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_3",
+      "start": 31,
+      "end": 34,
+      "original_text": "156",
+      "original_value": "156"
+    },
+    "batch": 2
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-2",
+    "question": "what was the five year change in the s&p 500 index?",
+    "evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 205 ;"
+    },
+    "gold_answer": "105",
+    "gold_numeric_answer": 105.0,
+    "program": "subtract(205, 100)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_2",
+      "start": 204,
+      "end": 207,
+      "original_text": "205",
+      "original_value": "205"
+    },
+    "batch": 2
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "question": "what are the net revenues in investment management in 2016 , in billions?",
+    "evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.22 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "gold_answer": "5.8",
+    "gold_numeric_answer": 5.81308,
+    "program": "add(const_1, 7%), divide(6.22, #0)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "text_25",
+      "start": 45,
+      "end": 49,
+      "original_text": "6.22",
+      "original_value": "6.22"
+    },
+    "batch": 2
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "question": "what is the total return if 100000 are invested in applied materials in 2008 and sold in 2011?",
+    "evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "gold_answer": "18210",
+    "gold_numeric_answer": 18210.0,
+    "program": "divide(100000, const_100), subtract(118.21, const_100), multiply(#0, #1)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 183,
+      "end": 189,
+      "original_text": "118.21",
+      "original_value": "118.21"
+    },
+    "batch": 2
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "question": "what was the average amount expensed by the company for the company contributions to the profit sharing and other savings plans from 2013 to 2015 in millions",
+    "evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million , respectively ."
+    },
+    "gold_answer": "19.7",
+    "gold_numeric_answer": 19.66667,
+    "program": "add(19.8, 21.9), add(17.3, #0), divide(#1, const_3)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "text_21",
+      "start": 118,
+      "end": 122,
+      "original_text": "21.9",
+      "original_value": "21.9"
+    },
+    "batch": 2
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-2",
+    "question": "what was the increase in the settlements with tax authorities as a percent of the tax liabilities observed during 2013 and 2014?",
+    "evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8 ) ;"
+    },
+    "gold_answer": "7.87%",
+    "gold_numeric_answer": 0.07879,
+    "program": "add(29, 4), add(8, 2), divide(29, #0), divide(8, #1), subtract(#2, #3)",
+    "num_operations": 5,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_5",
+      "start": 187,
+      "end": 188,
+      "original_text": "8",
+      "original_value": "8"
+    },
+    "batch": 2
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-3",
+    "question": "what was map's 3 year growth of gasoline production?",
+    "evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 748 ;"
+    },
+    "gold_answer": "3.7%",
+    "gold_numeric_answer": 0.03743,
+    "program": "subtract(776, 748), divide(#0, 748)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 117,
+      "end": 120,
+      "original_text": "748",
+      "original_value": "748"
+    },
+    "batch": 2
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "question": "what portion of the long-term debt is due in the next 12 months?",
+    "evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10591 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "gold_answer": "3.1%",
+    "gold_numeric_answer": 0.03135,
+    "program": "divide(332, 10591)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "table_1",
+      "start": 59,
+      "end": 64,
+      "original_text": "10591",
+      "original_value": "10591"
+    },
+    "batch": 2
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "question": "what was the percent change in net unrealized loss on available-for-sale securities between 2008 and 2009?",
+    "evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1636 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "gold_answer": "-68%",
+    "gold_numeric_answer": 2.18154,
+    "program": "subtract(-5205, -1636), divide(#0, -1636)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_3",
+      "start": 84,
+      "end": 89,
+      "original_text": "-1636",
+      "original_value": "-1636"
+    },
+    "batch": 2
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "question": "what was the average impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?",
+    "evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38 ;"
+    },
+    "gold_answer": "35000000",
+    "gold_numeric_answer": 35000000.0,
+    "program": "add(32, 38), divide(#0, const_2), multiply(#1, const_1000000)",
+    "num_operations": 3,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_2",
+      "start": 100,
+      "end": 102,
+      "original_text": "38",
+      "original_value": "38"
+    },
+    "batch": 2
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-1",
+    "question": "the specific reserves in the alll as of december 31 , 2012 were what percent of the tdr portfolio?",
+    "evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 587 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "gold_answer": "20.5%",
+    "gold_numeric_answer": 0.20532,
+    "program": "divide(587, 2859)",
+    "num_operations": 1,
+    "complexity": "easy",
+    "corruption_target": {
+      "evidence_id": "text_6",
+      "start": 43,
+      "end": 46,
+      "original_text": "587",
+      "original_value": "587"
+    },
+    "batch": 2
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-3",
+    "question": "in 2017 what was the percent of the total amortization expense that was due in 2019",
+    "evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "gold_answer": "26.3%",
+    "gold_numeric_answer": 0.26341,
+    "program": "add(64, 54), add(52, #0), add(#1, 19), add(#2, 16), divide(54, #3)",
+    "num_operations": 5,
+    "complexity": "hard",
+    "corruption_target": {
+      "evidence_id": "table_4",
+      "start": 31,
+      "end": 33,
+      "original_text": "52",
+      "original_value": "52"
+    },
+    "batch": 2
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;"
+    },
+    "gold_answer": "29%",
+    "gold_numeric_answer": 0.27273,
+    "program": "subtract(11.2, 8.8), divide(#0, 8.8)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_5",
+      "start": 103,
+      "end": 106,
+      "original_text": "8.8",
+      "original_value": "8.8"
+    },
+    "batch": 2
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "question": "what would 2015 net revenue have been in millions assuming there was no impact from both the retail electric price change and the impact of volume/weather in the year?",
+    "evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 187 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "gold_answer": "6111",
+    "gold_numeric_answer": 6111.0,
+    "program": "add(187, 95), add(5829, #0)",
+    "num_operations": 2,
+    "complexity": "medium",
+    "corruption_target": {
+      "evidence_id": "table_2",
+      "start": 55,
+      "end": 58,
+      "original_text": "187",
+      "original_value": "187"
+    },
+    "batch": 2
+  }
+]
