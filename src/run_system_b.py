@@ -1,6 +1,8 @@
 """Run System B over the experiment records and save one JSON line per record.
 
-Needs a local Ollama server (`ollama serve`) with the model pulled; no API key.
+Backends:
+    --backend gemini   Google AI Studio free tier; needs GEMINI_API_KEY in .env (git ignores .env)
+    --backend ollama   local model; needs `ollama serve` and the model pulled; no key
 
 Examples (from the repo root):
     python src/run_system_b.py --severity clean --limit 3        # smoke test
@@ -14,13 +16,30 @@ Output:
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 
-from agent_b import DEFAULT_MAX_TURNS, DEFAULT_MODEL, DEFAULT_OLLAMA_URL, AgentB, OllamaClient
+from agent_b import DEFAULT_MAX_TURNS, AgentB
+from llm_backends import DEFAULT_OLLAMA_URL, GeminiBackend, OllamaBackend
+
+DEFAULT_MODELS = {"gemini": "gemini-3.5-flash-lite", "ollama": "qwen3:4b"}
+
+
+def load_dotenv(path=".env"):
+    """Load KEY=value lines from .env without overriding variables already set."""
+    p = Path(path)
+    if not p.exists():
+        return
+    for line in p.read_text().splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            key, value = line.split("=", 1)
+            key = key.strip().removeprefix("export ").strip()
+            os.environ.setdefault(key, value.strip().strip("'\""))
 
 
 def git_commit():
@@ -30,22 +49,30 @@ def git_commit():
         return None
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--data", default="data/processed/experiment_data.json")
     parser.add_argument("--run-name", default="system_b")
-    parser.add_argument("--model", default=DEFAULT_MODEL)
+    parser.add_argument("--backend", choices=["gemini", "ollama"], default="gemini")
+    parser.add_argument("--model", help="Default: gemini-3.5-flash-lite (gemini) or qwen3:4b (ollama)")
+    parser.add_argument("--min-interval", type=float, default=4.0,
+                        help="Gemini only: seconds between requests (free-tier rate limit)")
     parser.add_argument("--no-think", action="store_true",
-                        help="Disable the model's thinking mode (faster, usually less accurate)")
+                        help="Ollama only: disable thinking (faster, usually less accurate)")
     parser.add_argument("--ollama-url", default=DEFAULT_OLLAMA_URL)
     parser.add_argument("--max-turns", type=int, default=DEFAULT_MAX_TURNS)
     parser.add_argument("--severity", nargs="*", help="Only these severities")
     parser.add_argument("--ids", nargs="*", help="Only these question ids")
     parser.add_argument("--limit", type=int, help="Max records to run")
-    parser.add_argument("--workers", type=int, default=1,
-                        help="Parallel questions (keep 1 unless OLLAMA_NUM_PARALLEL is raised)")
-    args = parser.parse_args()
+    parser.add_argument("--workers", type=int,
+                        help="Parallel questions (default 1; requests are rate limited anyway)")
+    parser.add_argument("--quiet", action="store_true",
+                        help="Only print one line per finished question")
+    args = parser.parse_args(argv)
+    model = args.model or DEFAULT_MODELS[args.backend]
+    workers = args.workers or 1
+    quiet = args.quiet or workers > 1     # step-by-step lines would interleave
 
     records = json.loads(Path(args.data).read_text())
     if args.severity:
@@ -71,8 +98,20 @@ def main():
     if args.limit:
         todo = todo[: args.limit]
 
-    agent = AgentB(client=OllamaClient(args.ollama_url), model=args.model,
-                   think=not args.no_think, max_turns=args.max_turns)
+    if args.backend == "gemini":
+        load_dotenv()
+        key = os.environ.get("GEMINI_API_KEY", "").strip()
+        if not key:
+            sys.exit("No Gemini API key found.\n"
+                     "Create a file named .env in the FinAgent folder containing:\n"
+                     "    GEMINI_API_KEY=your-key-from-aistudio.google.com\n"
+                     "(.env is in .gitignore, so it will not be committed.)")
+        backend = GeminiBackend(api_key=key, model=model, min_interval=args.min_interval)
+    else:
+        backend = OllamaBackend(model=model, think=not args.no_think, base_url=args.ollama_url)
+
+    agent = AgentB(backend=backend, max_turns=args.max_turns,
+                   log=None if quiet else (lambda m: print(m, flush=True)))
 
     config = agent.config() | {
         "data": args.data,
@@ -83,14 +122,20 @@ def main():
 
     print(f"{len(done)} already done, running {len(todo)} -> {out_file}")
 
-    with ThreadPoolExecutor(max_workers=args.workers) as pool, out_file.open("a") as f:
-        futures = [pool.submit(agent.answer, r) for r in todo]
+    with ThreadPoolExecutor(max_workers=workers) as pool, out_file.open("a") as f:
+        def run_one(position, record):
+            if not quiet:
+                print(f"\n[{position}/{len(todo)}] {record['id']} ({record['severity']}): "
+                      f"{record['question']}", flush=True)
+            return agent.answer(record)
+
+        futures = [pool.submit(run_one, i, r) for i, r in enumerate(todo, 1)]
         for i, future in enumerate(as_completed(futures), 1):
             row = future.result()
             f.write(json.dumps(row) + "\n")
             f.flush()
             status = row["error"] or f"answer={row['answer_normalized']} gold={row['gold_numeric_answer']}"
-            print(f"[{i}/{len(todo)}] {row['id']} ({row['severity']}): {status} "
+            print(f"  done {i}/{len(todo)}: {row['id']} ({row['severity']}): {status} "
                   f"| tools={row['num_tool_calls']} {row['latency_s']}s", flush=True)
 
 

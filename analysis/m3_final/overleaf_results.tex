@@ -1,0 +1,52 @@
+% Draft sections; paste into existing NeurIPS document, not a standalone paper.
+% Requires graphicx; upload the five PNG files to the same Overleaf directory.
+\section{Experimental Results}
+We evaluated 90 distinct FinQA questions (30 per complexity category), comprising a 30-question pilot and 60 newly selected questions. System A was evaluated on clean evidence only, while Systems B and C were evaluated on clean, subtle ($+1\%$), moderate ($+10\%$), and extreme ($10\times$) corruption conditions. The supplied logs contain 810 unique system--question--condition records. All report the same model, \texttt{gemini-3.5-flash-lite}. Accuracy uses the original FinQA numerical reference answers, explicit percentage normalization, a 1\% relative tolerance (absolute floor $10^{-6}$), and counts execution errors as incorrect. The figures below use the latest saved results; complete attempt histories and all run configurations were unavailable for this analysis.
+
+\begin{table}[t]
+\centering
+\caption{Answer accuracy on the combined 90-question evaluation. A dash denotes a condition not evaluated.}
+\label{tab:accuracy}
+\begin{tabular}{lrrr}
+\hline
+Condition & A & B & C \\
+\hline
+Clean & 60/90 & 60/90 & 59/90 \\
+$+1\%$ & -- & 26/90 & 48/90 \\
+$+10\%$ & -- & 2/90 & 41/90 \\
+$10\times$ & -- & 6/90 & 39/90 \\
+All corrupted & -- & 34/270 & 128/270 \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{Clean evidence.} Systems A and B both achieved 66.7\% accuracy, while C achieved 65.6\%. Thus, tool access did not improve overall clean-evidence accuracy on this sample. In particular, A, B, and C answered 18, 17, and 15 of the 30 hard clean questions correctly, respectively; these results do not support a general advantage for agents on more complex questions.
+
+\paragraph{Corrupted evidence.} System B achieved 12.6\% accuracy across corrupted conditions, compared with 47.4\% for C, an improvement of 34.8 percentage points. The verification benefit was similar on the pilot (7.8\% versus 42.2\%) and the 60-question expansion (15.0\% versus 50.0\%). A paired percentile bootstrap with 5,000 resamples of question IDs, retaining all three corruption conditions within each resampled question, yielded a descriptive 95\% interval of 27.0--43.0 percentage points for the pooled C--B difference. The interval reflects variation across sampled questions, not model reruns or uncertainty from the selection and retry procedures.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.85\linewidth]{accuracy_vs_severity.png}
+\caption{Accuracy under increasing corruption severity (90 questions per condition).}
+\label{fig:severity}
+\end{figure}
+
+\paragraph{Complexity.} Across corrupted conditions, C achieved 50.0\%, 53.3\%, and 38.9\% accuracy for easy, medium, and hard questions, respectively, compared with 20.0\%, 3.3\%, and 14.4\% for B. Each group includes 90 system-specific corrupted records. Verification improved accuracy across all groups, although the relationship between operation count and accuracy was not monotonic.
+
+\paragraph{Computational overhead.} On clean evidence, A, B, and C averaged approximately 618, 5,706, and 7,978 tokens and 5.1, 27.3, and 31.4 seconds per saved run, respectively. Under corruption, B averaged 6,878 tokens and 36.3 seconds, while C averaged 14,574 tokens and 47.0 seconds. One C run lacked token telemetry and was excluded from that mean. These are saved-run costs rather than the total costs of all retries; latency includes API and execution effects. B recorded 20 maximum-turn failures in 360 records, whereas C recorded 42 maximum-turn failures and three API failures in 360 records.
+
+\section{Discussion and Error Analysis}
+\paragraph{Detection does not imply correction.} C detected the injected discrepancy in 244 of 270 corrupted runs (90.4\%), but answered only 128 correctly (47.4\%). Of the 244 runs with a detected discrepancy, 127 produced a correct answer (52.0\%). The discrepancy is identified by a numerical comparison with the uncorrupted evidence; this does not demonstrate independent recognition of suspicious values by the language model.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.85\linewidth]{detection_vs_accuracy.png}
+\caption{System C discrepancy detection and final answer accuracy. Both rates use all 90 runs per corrupted condition.}
+\label{fig:detection}
+\end{figure}
+
+We examined successful calculator expressions following a verification response matching the injected discrepancy. In 165 of the 244 detected runs, only the original numeric literal appeared; in 42, only the corrupted literal appeared; in two, both appeared; in eight, neither appeared; and 27 had no successful subsequent calculation. These categories are a literal-matching diagnostic, not definitive semantic attribution: signs, equivalent unit conversions, intermediate computations, or unrelated occurrences may confound the heuristic. Of the 42 corrupted-only traces, 34 were scored incorrect. Manual inspection is necessary to establish the causal role of the corrupted operand in each case.
+
+\paragraph{Illustrative correction failure.} In question \texttt{AWK/2018/page\_146.pdf-2}, the agent was asked for the price per share of a stock repurchase. Under moderate corruption, the retrieved share count was changed from 0.7 to 0.77. Although verification returned 0.7, C subsequently calculated $54/0.77 \approx 70.13$, rather than $54/0.7 \approx 77.14$. This illustrates that a mandatory verification call does not enforce the use of its corrected output.
+
+\paragraph{Limitations.} Verification accesses uncorrupted FinQA evidence rather than a genuinely independent information source. Corruptions are synthetic, and complexity is approximated by the number of annotated operations. The original benchmark labels can contain ambiguities or inconsistencies, and the tolerance may credit small propagated errors. The pilot and expansion used different eligibility screening, so we also report their results separately. Finally, the supplied logs reflect final saved attempts; complete retry histories and configuration files were not supplied. We cannot establish identical retry exposure across systems, and reported accuracy and computational overhead must be interpreted accordingly. Future work should enforce verified operands at the calculator interface, evaluate independent verification sources, audit the reference labels, and use a predetermined retry policy with repeated model runs.

@@ -1,0 +1,15 @@
+{
+  "system": "A",
+  "backend": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "reasoning_effort": "model default",
+  "min_interval_s": 4.0,
+  "evidence_in_context": true,
+  "system_prompt": "You are a financial analyst answering a question about one company's annual financial report.\n\nThe report excerpts are given below the question's context. They are short, and table rows are written as sentences (for example \"the total of 2002 is $ 22258 ;\" means the 2002 column of the total row is 22258). Base your answer only on figures from these excerpts.\n\nWork through the question step by step and do the arithmetic carefully, keeping full precision in intermediate steps. You have no tools.\n\nFinish with a single JSON object on its own line, and nothing after it:\n{\"answer\": <number>, \"is_percentage\": <true|false>, \"explanation\": \"<one short sentence>\"}\n- If the question asks for a percentage, percent change, growth rate or share, give the answer in percent units (e.g. 37.81 for 37.81%) and set is_percentage to true.\n- Otherwise give the number in the units the question implies (e.g. millions if the report states figures in millions) and set is_percentage to false.\n- Do not round more than the calculation requires.",
+  "tools": [],
+  "data": "data/processed/m3_batch_2.json",
+  "data_sha256": "f97aba495781761bfb7a9fe5b5ce09f0c3bdf4dc3d1ba5b67ed7dc51ed7a75e5",
+  "git_commit": "57284d3400c7f3e5ee8747481913cc140fa78abb",
+  "started_at": "2026-12-10T21:09:51.470460+00:00"
+}
