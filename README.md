@@ -100,7 +100,7 @@ Each `results/<run>/` folder holds `results.jsonl` (one line per question and se
 
 | Folder | Milestone | System | Records |
 |---|---|---|---|
-| `pilot_a_gemini`, `pilot_b_gemini` | M2 | A, B | 30 questions |
+| `pilot_a_gemini`, `pilot_b_gemini`, `pilot_c_gemini` | M2 | A, B, C | 30 questions |
 | `m3_a_batch1`, `m3_a_batch2` | M3 | A | 60 questions, clean |
 | `m3_b_batch1`, `m3_b_batch2` | M3 | B | 60 questions × 4 severities |
 | `m3_c_batch1`, `m3_c_batch2` | M3 | C | 60 questions × 4 severities |
