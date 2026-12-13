@@ -28,6 +28,7 @@ All systems use the same model (`gemini-3.5-flash-lite`, temperature 0) through 
 | `src/score.py` | Scores A, B and C with the same rules (strict and gold-resolved) |
 | `src/analyze_system_b.py` | Categorizes System B failures on M3 |
 | `src/main.py` | One-click smoke/full run of the systems from VS Code |
+| `analysis/m3_final/` | Final combined analysis of all 810 records (M2 + M3, Systems A, B, C): metrics, bootstrap, figures and LaTeX results draft |
 | `src/test_*.py` | Offline tests (no API calls) |
 | `data/processed/` | Selected questions, experiment records and manifests (M2 and M3) |
 | `results/` | Raw run logs (see below) |
@@ -105,4 +106,18 @@ Each `results/<run>/` folder holds `results.jsonl` (one line per question and se
 | `m3_c_batch1`, `m3_c_batch2` | M3 | C | 60 questions × 4 severities |
 | `m3_b_analysis` | M3 | B | Per-record failure categories |
 
-System B on M3, strict scoring with `src/score.py`: 60.0% on clean evidence, 1.7% at moderate and 5.0% at extreme corruption. In 142 of 180 corrupted records the agent used the corrupted number in its own calculations. See the report for the full comparison of A, B and C.
+### Final analysis
+
+`analysis/m3_final/` holds the team's final analysis over all 90 questions (810 records): `combined_results.csv` (every record with correctness), `summary_metrics.csv`, `complexity_metrics.csv`, `paired_bootstrap.csv`, `verification_trace_review.csv`, the report figures (PNG, 300 DPI) and `overleaf_results.tex`. `analyze.py` produced them from a zip of the result folders (`python analyze.py results.zip`; needs matplotlib) and makes no API calls.
+
+Headline results (90 questions; 1% relative tolerance, percentages normalized, errors count as incorrect):
+
+| Condition | A | B | C |
+|---|---|---|---|
+| Clean | 60/90 (66.7%) | 60/90 (66.7%) | 59/90 (65.6%) |
+| Subtle (+1%) | – | 26/90 | 48/90 |
+| Moderate (+10%) | – | 2/90 | 41/90 |
+| Extreme (10×) | – | 6/90 | 39/90 |
+| All corrupted | – | 34/270 (12.6%) | 128/270 (47.4%) |
+
+Tools alone do not protect against corrupted evidence: System B uses the corrupted number in most corrupted runs, while System C's verification raises corrupted-evidence accuracy by about 35 percentage points (paired bootstrap 95% interval 27–43 pp). `src/score.py` gives a stricter alternative scoring (relative tolerance 0.1%) with a gold-label repair step.
