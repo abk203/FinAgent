@@ -1,0 +1,534 @@
+[
+  {
+    "id": "HUM/2017/page_118.pdf-2",
+    "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "gold_answer": "1.19",
+    "gold_numeric_answer": 1.18519,
+    "corruption_metadata": null
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-2",
+    "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64.64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "gold_answer": "1.19",
+    "gold_numeric_answer": 1.18519,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "subtle",
+      "original_value": "64",
+      "corrupted_value": "64.64",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-2",
+    "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 70.4 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "gold_answer": "1.19",
+    "gold_numeric_answer": 1.18519,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "moderate",
+      "original_value": "64",
+      "corrupted_value": "70.40",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-2",
+    "question": "what was the ratio of the amortization expense for other intangible assets from to 20192018",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 640 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;"
+    },
+    "gold_answer": "1.19",
+    "gold_numeric_answer": 1.18519,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "extreme",
+      "original_value": "64",
+      "corrupted_value": "640",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+    },
+    "verification_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+    },
+    "gold_answer": "1.2%",
+    "gold_numeric_answer": 0.01197,
+    "corruption_metadata": null
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6562.98 and $ 6323 , respectively ."
+    },
+    "verification_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+    },
+    "gold_answer": "1.2%",
+    "gold_numeric_answer": 0.01197,
+    "corruption_metadata": {
+      "evidence_id": "text_8",
+      "severity": "subtle",
+      "original_value": "6498",
+      "corrupted_value": "6562.98",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 7147.8 and $ 6323 , respectively ."
+    },
+    "verification_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+    },
+    "gold_answer": "1.2%",
+    "gold_numeric_answer": 0.01197,
+    "corruption_metadata": {
+      "evidence_id": "text_8",
+      "severity": "moderate",
+      "original_value": "6498",
+      "corrupted_value": "7147.80",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "question": "what was canadian nol's as a percentage of state nol's in 2014?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 64980 and $ 6323 , respectively ."
+    },
+    "verification_evidence": {
+      "text_6": "at december 31 , 2014 and 2013 , the company had state nols of $ 542705 and $ 628049 , respectively , a portion of which are offset by a valuation allowance because the company does not believe these nols are more likely than not to be realized .",
+      "text_8": "at december 31 , 2014 and 2013 , the company had canadian nol carryforwards of $ 6498 and $ 6323 , respectively ."
+    },
+    "gold_answer": "1.2%",
+    "gold_numeric_answer": 0.01197,
+    "corruption_metadata": {
+      "evidence_id": "text_8",
+      "severity": "extreme",
+      "original_value": "6498",
+      "corrupted_value": "64980",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "question": "what was the percent of the change in the volatility factor",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "gold_answer": "-5%",
+    "gold_numeric_answer": -0.0495,
+    "corruption_metadata": null
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "question": "what was the percent of the change in the volatility factor",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 29.088 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "gold_answer": "-5%",
+    "gold_numeric_answer": -0.0495,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "subtle",
+      "original_value": "28.8",
+      "corrupted_value": "29.088",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "question": "what was the percent of the change in the volatility factor",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 31.68 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "gold_answer": "-5%",
+    "gold_numeric_answer": -0.0495,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "moderate",
+      "original_value": "28.8",
+      "corrupted_value": "31.680",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "question": "what was the percent of the change in the volatility factor",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 288 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "the volatility factor of 2015 is 26.2% ( 26.2 % ) ; the volatility factor of 2014 is 28.8% ( 28.8 % ) ; the volatility factor of 2013 is 30.3% ( 30.3 % ) ;"
+    },
+    "gold_answer": "-5%",
+    "gold_numeric_answer": -0.0495,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "extreme",
+      "original_value": "28.8",
+      "corrupted_value": "288.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+    },
+    "verification_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+    },
+    "gold_answer": "10.6%",
+    "gold_numeric_answer": 0.10563,
+    "corruption_metadata": null
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.9437 and $ 46.21 , respectively ."
+    },
+    "verification_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+    },
+    "gold_answer": "10.6%",
+    "gold_numeric_answer": 0.10563,
+    "corruption_metadata": {
+      "evidence_id": "text_13",
+      "severity": "subtle",
+      "original_value": "57.37",
+      "corrupted_value": "57.9437",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 63.107 and $ 46.21 , respectively ."
+    },
+    "verification_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+    },
+    "gold_answer": "10.6%",
+    "gold_numeric_answer": 0.10563,
+    "corruption_metadata": {
+      "evidence_id": "text_13",
+      "severity": "moderate",
+      "original_value": "57.37",
+      "corrupted_value": "63.1070",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "question": "what was the percentage change in the weighted average fair value on the date of the award of the common stock",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 573.7 and $ 46.21 , respectively ."
+    },
+    "verification_evidence": {
+      "text_11": "in addition , outside directors can elect to have director fees paid in stock or can elect to defer payment of stock .",
+      "text_13": "in 2017 , 2016 and 2015 , we awarded 15311 , 16471 and 19695 shares of company common stock to outside directors with a weighted average fair value on the date of the award of $ 63.43 , $ 57.37 and $ 46.21 , respectively ."
+    },
+    "gold_answer": "10.6%",
+    "gold_numeric_answer": 0.10563,
+    "corruption_metadata": {
+      "evidence_id": "text_13",
+      "severity": "extreme",
+      "original_value": "57.37",
+      "corrupted_value": "573.70",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "verification_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "gold_answer": "22.25%",
+    "gold_numeric_answer": -0.96929,
+    "corruption_metadata": null
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 101 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "verification_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "gold_answer": "22.25%",
+    "gold_numeric_answer": -0.96929,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "subtle",
+      "original_value": "100",
+      "corrupted_value": "101.00",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 110 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "verification_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "gold_answer": "22.25%",
+    "gold_numeric_answer": -0.96929,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "moderate",
+      "original_value": "100",
+      "corrupted_value": "110.00",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "question": "what is the annualized return for the s&p 500 aematerials index during 2012 and 2017?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 1000 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "verification_evidence": {
+      "table_3": "as of december 31 , the s&p 500 aematerials index of 2012 is 100 ; the s&p 500 aematerials index of 2013 is 125.60 ; the s&p 500 aematerials index of 2014 is 134.28 ; the s&p 500 aematerials index of 2015 is 123.03 ; the s&p 500 aematerials index of 2016 is 143.56 ; the s&p 500 aematerials index of 2017 is 177.79 ;",
+      "text_1": "the graph assumes , in each case , an initial investment of $ 100 on december 31 , 2012 , and the reinvestment of dividends ."
+    },
+    "gold_answer": "22.25%",
+    "gold_numeric_answer": -0.96929,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "extreme",
+      "original_value": "100",
+      "corrupted_value": "1000",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-2",
+    "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "verification_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "gold_answer": "2.9266",
+    "gold_numeric_answer": 2.92667,
+    "corruption_metadata": null
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-2",
+    "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 2.9189 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "verification_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "gold_answer": "2.9266",
+    "gold_numeric_answer": 2.92667,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "subtle",
+      "original_value": "2.89",
+      "corrupted_value": "2.9189",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-2",
+    "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 3.179 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "verification_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "gold_answer": "2.9266",
+    "gold_numeric_answer": 2.92667,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "moderate",
+      "original_value": "2.89",
+      "corrupted_value": "3.1790",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-2",
+    "question": "in years , what is the average contractual term for 2013 , 2014 , 2015?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 28.9 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "verification_evidence": {
+      "table_4": "the contractual term ( years ) of 2015 is 2.89 ; the contractual term ( years ) of 2014 is 2.89 ; the contractual term ( years ) of 2013 is 3.0 ;",
+      "text_18": "the following table presents the assumptions related to performance share units granted. ."
+    },
+    "gold_answer": "2.9266",
+    "gold_numeric_answer": 2.92667,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "extreme",
+      "original_value": "2.89",
+      "corrupted_value": "28.90",
+      "relative_error": "9"
+    }
+  }
+]
