@@ -1,15 +1,11 @@
-"""One-click entry point for System B.
+"""One-click entry point for Systems A and B.
 
 Open this file in VS Code and press Run (or F5). It will:
   1. check the model is reachable (Gemini API key, or the local Ollama server),
   2. run the offline tests,
-  3. run System B on the questions,
-  4. print a short summary.
+  3. run each system in SYSTEMS on the questions (same model for all),
+  4. print a short summary per system and a side-by-side comparison.
 
-Edit the settings below to choose the backend and how many questions to run.
-For Gemini, put your free AI Studio key in a file named .env in the FinAgent folder:
-    GEMINI_API_KEY=...
-(.env is in .gitignore, so it is never committed.)
 """
 
 import json
@@ -21,11 +17,10 @@ import time
 import urllib.request
 from pathlib import Path
 
-# ---------------------------------------------------------------------------
-# Settings: edit these
-# ---------------------------------------------------------------------------
+
 MODE = "smoke"          # "smoke" = 3 clean questions
                         # "full"  = all 120 records (resumes if stopped)
+SYSTEMS = ["A", "B", "C"]    # which systems to run, in order. A = single-pass LLM, B = tool agent
 BACKEND = "gemini"      # "gemini" = Google AI Studio free tier: fast, needs GEMINI_API_KEY in .env
                         # "ollama" = free local model, no key: minutes per question
 GEMINI_MODEL = "gemini-3.5-flash-lite"
@@ -35,10 +30,11 @@ OLLAMA_URL = "http://localhost:11434"
 # ---------------------------------------------------------------------------
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-RUNS = {
-    "smoke": ["--severity", "clean", "--limit", "3", "--run-name", "smoke_b"],
-    "full": ["--run-name", "pilot_b"],
+MODE_ARGS = {
+    "smoke": ["--severity", "clean", "--limit", "3"],
+    "full": [],
 }
+RUN_PREFIX = {"smoke": "smoke", "full": "pilot"}
 
 
 def ollama_up():
@@ -93,12 +89,37 @@ def ensure_gemini():
     print(f"Gemini key works. Model: {GEMINI_MODEL}.")
 
 
+
 def run_tests():
     print("\n=== Step 1: offline tests ===")
-    result = subprocess.run([sys.executable, str(REPO_ROOT / "src" / "test_agent_b.py")],
-                            cwd=REPO_ROOT)
-    if result.returncode != 0:
-        sys.exit("Tests failed; fix them before running the experiment.")
+
+    for filename in [
+        "test_agent_b.py",
+        "test_agent_c.py"
+    ]:
+
+        print(f"\nRunning {filename}")
+
+        result = subprocess.run(
+            [
+                sys.executable,
+                str(REPO_ROOT / "src" / filename)
+            ],
+            cwd=REPO_ROOT
+        )
+
+        if result.returncode != 0:
+            sys.exit(
+                "Tests failed. Fix them before running experiments."
+            )
+
+# def run_tests():
+#     print("\n=== Step 1: offline tests ===")
+#     # Add src/test_agent_a.py here once it exists.
+#     result = subprocess.run([sys.executable, str(REPO_ROOT / "src" / "test_agent_b.py")],
+#                             cwd=REPO_ROOT)
+#     if result.returncode != 0:
+#         sys.exit("Tests failed; fix them before running the experiment.")
 
 
 def matches(answer, gold):
@@ -114,10 +135,11 @@ def matches(answer, gold):
     return abs(answer - gold) <= max(0.01 * abs(gold), 1e-4)
 
 
-def summarize(run_name):
+def summarize(system, run_name):
+    """Print per-question results; return {severity: [correct, total]}."""
     path = REPO_ROOT / "results" / run_name / "results.jsonl"
     rows = [json.loads(line) for line in path.read_text().splitlines()]
-    print(f"\n=== Summary: {path.relative_to(REPO_ROOT)} ===")
+    print(f"\n=== Summary, System {system}: {path.relative_to(REPO_ROOT)} ===")
     by_severity = {}
     for row in rows:
         ok = matches(row["answer_normalized"], row["gold_numeric_answer"])
@@ -130,12 +152,30 @@ def summarize(run_name):
     print("\n  Rough accuracy (within 1% of gold):")
     for severity, (ok, total) in by_severity.items():
         print(f"    {severity:<8} {ok}/{total}")
+    return by_severity
+
+
+def compare(results):
+    """Side-by-side rough accuracy for every system that ran."""
+    if len(results) < 2:
+        return
+    severities = []
+    for by_severity in results.values():
+        severities += [s for s in by_severity if s not in severities]
+    print("\n=== Comparison (rough accuracy, within 1% of gold) ===")
+    print(f"  {'severity':<10}" + "".join(f"System {s:<8}" for s in results))
+    for severity in severities:
+        cells = []
+        for by_severity in results.values():
+            ok, total = by_severity.get(severity, (0, 0))
+            cells.append(f"{ok}/{total}".ljust(15))
+        print(f"  {severity:<10}" + "".join(cells))
 
 
 def main():
     os.chdir(REPO_ROOT)
     sys.path.insert(0, str(REPO_ROOT / "src"))
-    print(f"FinAgent System B | mode={MODE} | backend={BACKEND}\n")
+    print(f"FinAgent Systems {'+'.join(SYSTEMS)} | mode={MODE} | backend={BACKEND}\n")
     if BACKEND == "gemini":
         ensure_gemini()
         model_args = ["--backend", "gemini", "--model", GEMINI_MODEL,
@@ -145,16 +185,28 @@ def main():
         model_args = ["--backend", "ollama", "--model", OLLAMA_MODEL, "--ollama-url", OLLAMA_URL]
     run_tests()
 
-    print(f"\n=== Step 2: running System B ({MODE}, {BACKEND}) ===")
-    if BACKEND == "ollama":
-        print("Each question takes a few minutes on a laptop; steps print as they happen.")
+    import run_system_a
     import run_system_b
-    args = list(RUNS[MODE])
-    run_name = args[args.index("--run-name") + 1] + ("_gemini" if BACKEND == "gemini" else "")
-    args[args.index("--run-name") + 1] = run_name
-    run_system_b.main(args + model_args)
+    import run_system_c
+    runners = {"A": run_system_a, "B": run_system_b, "C": run_system_c}
 
-    summarize(run_name)
+    results = {}
+    for n, system in enumerate(SYSTEMS, 1):
+        print(f"\n=== Step {n + 1}: running System {system} ({MODE}, {BACKEND}) ===")
+        if BACKEND == "ollama":
+            print("Each question takes a few minutes on a laptop; steps print as they happen.")
+        run_name = f"{RUN_PREFIX[MODE]}_{system.lower()}" + ("_gemini" if BACKEND == "gemini" else "")
+        # args = MODE_ARGS[MODE] + ["--run-name", run_name]
+        # runners[system].main(args + model_args)
+        args = MODE_ARGS[MODE] + ["--run-name", run_name]
+
+        if system == "A" and MODE == "full":
+            args += ["--severity", "clean"]
+
+        runners[system].main(args + model_args)
+        results[system] = summarize(system, run_name)
+
+    compare(results)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,2638 @@
+[
+  {
+    "id": "HII/2015/page_121.pdf-3",
+    "question": "what was the total sales as of december 312014 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1717 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1717 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "gold_answer": "6957",
+    "gold_numeric_answer": 6957.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "HII/2015/page_121.pdf-3",
+    "question": "what was the total sales as of december 312014 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1734.17 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1717 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "gold_answer": "6957",
+    "gold_numeric_answer": 6957.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "1717",
+      "corrupted_value": "1734.17",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "HII/2015/page_121.pdf-3",
+    "question": "what was the total sales as of december 312014 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1888.7 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1717 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "gold_answer": "6957",
+    "gold_numeric_answer": 6957.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "1717",
+      "corrupted_value": "1888.70",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "HII/2015/page_121.pdf-3",
+    "question": "what was the total sales as of december 312014 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 17170 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions except per share amounts ) the sales and service revenues of year ended december 31 2014 1st qtr is $ 1594 ; the sales and service revenues of year ended december 31 2014 2nd qtr is $ 1719 ; the sales and service revenues of year ended december 31 2014 3rd qtr is $ 1717 ; the sales and service revenues of year ended december 31 2014 4th qtr ( 3 ) is $ 1927 ;"
+    },
+    "gold_answer": "6957",
+    "gold_numeric_answer": 6957.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "1717",
+      "corrupted_value": "17170",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-3",
+    "question": "what was entergy gulf states louisiana 2019s receivables from the money pool from 2008 to 2011 in millions",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50131 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "verification_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50131 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "gold_answer": "37079.75",
+    "gold_numeric_answer": 74161.5,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-3",
+    "question": "what was entergy gulf states louisiana 2019s receivables from the money pool from 2008 to 2011 in millions",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50632.31 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "verification_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50131 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "gold_answer": "37079.75",
+    "gold_numeric_answer": 74161.5,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "subtle",
+      "original_value": "50131",
+      "corrupted_value": "50632.31",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-3",
+    "question": "what was entergy gulf states louisiana 2019s receivables from the money pool from 2008 to 2011 in millions",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 55144.1 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "verification_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50131 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "gold_answer": "37079.75",
+    "gold_numeric_answer": 74161.5,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "moderate",
+      "original_value": "50131",
+      "corrupted_value": "55144.10",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-3",
+    "question": "what was entergy gulf states louisiana 2019s receivables from the money pool from 2008 to 2011 in millions",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 501310 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "verification_evidence": {
+      "table_2": "2011 the $ 23596 of 2010 is $ 63003 ; the $ 23596 of 2009 is $ 50131 ; the $ 23596 of 2008 is $ 11589 ;"
+    },
+    "gold_answer": "37079.75",
+    "gold_numeric_answer": 74161.5,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "extreme",
+      "original_value": "50131",
+      "corrupted_value": "501310",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "question": "what is the percent change in general and administrative expense from 2000 to 2001?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.1 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "verification_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.1 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "gold_answer": "-26.1%",
+    "gold_numeric_answer": -26.06635,
+    "corruption_metadata": null
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "question": "what is the percent change in general and administrative expense from 2000 to 2001?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.311 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "verification_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.1 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "gold_answer": "-26.1%",
+    "gold_numeric_answer": -26.06635,
+    "corruption_metadata": {
+      "evidence_id": "text_17",
+      "severity": "subtle",
+      "original_value": "21.1",
+      "corrupted_value": "21.311",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "question": "what is the percent change in general and administrative expense from 2000 to 2001?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 23.21 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "verification_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.1 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "gold_answer": "-26.1%",
+    "gold_numeric_answer": -26.06635,
+    "corruption_metadata": {
+      "evidence_id": "text_17",
+      "severity": "moderate",
+      "original_value": "21.1",
+      "corrupted_value": "23.210",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "question": "what is the percent change in general and administrative expense from 2000 to 2001?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 211 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "verification_evidence": {
+      "text_1": "the company has maintained a significantly lower balance on its lines of credit throughout 2001 compared to 2000 , as a result of its property dispositions proceeds used to fund future development , combined with a lower development level as a result of the slower economy .",
+      "text_17": "general and administrative expense general and administrative expense decreased from $ 21.1 million in 2000 to $ 15.6 million for the year ended december 31 , 2001 , through overhead cost reduction efforts ."
+    },
+    "gold_answer": "-26.1%",
+    "gold_numeric_answer": -26.06635,
+    "corruption_metadata": {
+      "evidence_id": "text_17",
+      "severity": "extreme",
+      "original_value": "21.1",
+      "corrupted_value": "211.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "question": "what was the change in otti between 2011 and 2012 , in millions?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.8 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "verification_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.8 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "gold_answer": "10.6",
+    "gold_numeric_answer": 10.6,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "question": "what was the change in otti between 2011 and 2012 , in millions?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.998 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "verification_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.8 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "gold_answer": "10.6",
+    "gold_numeric_answer": 10.6,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "19.8",
+      "corrupted_value": "19.998",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "question": "what was the change in otti between 2011 and 2012 , in millions?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 21.78 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "verification_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.8 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "gold_answer": "10.6",
+    "gold_numeric_answer": 10.6,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "19.8",
+      "corrupted_value": "21.780",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "question": "what was the change in otti between 2011 and 2012 , in millions?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 198 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "verification_evidence": {
+      "table_1": "the other-than-temporary impairment ( 201cotti 201d ) of year ended december 31 2012 is $ -19.8 ( 19.8 ) ; the other-than-temporary impairment ( 201cotti 201d ) of 2011 is $ -9.2 ( 9.2 ) ;"
+    },
+    "gold_answer": "10.6",
+    "gold_numeric_answer": 10.6,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "19.8",
+      "corrupted_value": "198.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-1",
+    "question": "what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 627.6 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 627.6 ;"
+    },
+    "gold_answer": "-11%",
+    "gold_numeric_answer": -0.10819,
+    "corruption_metadata": null
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-1",
+    "question": "what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 633.876 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 627.6 ;"
+    },
+    "gold_answer": "-11%",
+    "gold_numeric_answer": -0.10819,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "627.6",
+      "corrupted_value": "633.876",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-1",
+    "question": "what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 690.36 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 627.6 ;"
+    },
+    "gold_answer": "-11%",
+    "gold_numeric_answer": -0.10819,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "627.6",
+      "corrupted_value": "690.360",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-1",
+    "question": "what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 6276 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( $ in millions ) the cash flows provided by ( used in ) operating activities including discontinued operations of 2010 is $ 515.2 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2009 is $ 559.7 ; the cash flows provided by ( used in ) operating activities including discontinued operations of 2008 is $ 627.6 ;"
+    },
+    "gold_answer": "-11%",
+    "gold_numeric_answer": -0.10819,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "627.6",
+      "corrupted_value": "6276.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-3",
+    "question": "what is the amount of interest applied to the annual long-term debt maturities in 2018?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 760000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "verification_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 760000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "gold_answer": "566808000",
+    "gold_numeric_answer": 56680800.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-3",
+    "question": "what is the amount of interest applied to the annual long-term debt maturities in 2018?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 767600 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "verification_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 760000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "gold_answer": "566808000",
+    "gold_numeric_answer": 56680800.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "760000",
+      "corrupted_value": "767600.00",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-3",
+    "question": "what is the amount of interest applied to the annual long-term debt maturities in 2018?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 836000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "verification_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 760000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "gold_answer": "566808000",
+    "gold_numeric_answer": 56680800.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "760000",
+      "corrupted_value": "836000.00",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-3",
+    "question": "what is the amount of interest applied to the annual long-term debt maturities in 2018?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 7600000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "verification_evidence": {
+      "table_1": "the 2018 of amount ( in thousands ) is $ 760000 ;",
+      "text_1": "( b ) pursuant to the nuclear waste policy act of 1982 , entergy 2019s nuclear owner/licensee subsidiaries have contracts with the doe for spent nuclear fuel disposal service . a0 a0the contracts include a one-time fee for generation prior to april 7 , 1983 . a0 a0entergy arkansas is the only entergy company that generated electric power with nuclear fuel prior to that date and includes the one-time fee , plus accrued interest , in long-term debt .",
+      "text_3": "( d ) this note did not have a stated interest rate , but had an implicit interest rate of 7.458% ( 7.458 % ) ."
+    },
+    "gold_answer": "566808000",
+    "gold_numeric_answer": 56680800.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "760000",
+      "corrupted_value": "7600000",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-3",
+    "question": "by how much did the low of mktx stock increase from 2011 to march 2012?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.57 ;"
+    },
+    "verification_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.57 ;"
+    },
+    "gold_answer": "19.1%",
+    "gold_numeric_answer": 0.19088,
+    "corruption_metadata": null
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-3",
+    "question": "by how much did the low of mktx stock increase from 2011 to march 2012?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.8157 ;"
+    },
+    "verification_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.57 ;"
+    },
+    "gold_answer": "19.1%",
+    "gold_numeric_answer": 0.19088,
+    "corruption_metadata": {
+      "evidence_id": "table_9",
+      "severity": "subtle",
+      "original_value": "24.57",
+      "corrupted_value": "24.8157",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-3",
+    "question": "by how much did the low of mktx stock increase from 2011 to march 2012?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 27.027 ;"
+    },
+    "verification_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.57 ;"
+    },
+    "gold_answer": "19.1%",
+    "gold_numeric_answer": 0.19088,
+    "corruption_metadata": {
+      "evidence_id": "table_9",
+      "severity": "moderate",
+      "original_value": "24.57",
+      "corrupted_value": "27.0270",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-3",
+    "question": "by how much did the low of mktx stock increase from 2011 to march 2012?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 245.7 ;"
+    },
+    "verification_evidence": {
+      "table_1": "2012 : the january 1 2012 to march 31 2012 of high is $ 37.79 ; the january 1 2012 to march 31 2012 of low is $ 29.26 ;",
+      "table_9": "2012 : the october 1 2011 to december 31 2011 of high is $ 31.16 ; the october 1 2011 to december 31 2011 of low is $ 24.57 ;"
+    },
+    "gold_answer": "19.1%",
+    "gold_numeric_answer": 0.19088,
+    "corruption_metadata": {
+      "evidence_id": "table_9",
+      "severity": "extreme",
+      "original_value": "24.57",
+      "corrupted_value": "245.70",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "question": "what was the average construction in progress impairment from 2004 to 2006 im millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "verification_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "gold_answer": "2.63",
+    "gold_numeric_answer": 2.63333,
+    "corruption_metadata": null
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "question": "what was the average construction in progress impairment from 2004 to 2006 im millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.646 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "verification_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "gold_answer": "2.63",
+    "gold_numeric_answer": 2.63333,
+    "corruption_metadata": {
+      "evidence_id": "text_14",
+      "severity": "subtle",
+      "original_value": "4.6",
+      "corrupted_value": "4.646",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "question": "what was the average construction in progress impairment from 2004 to 2006 im millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 5.06 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "verification_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "gold_answer": "2.63",
+    "gold_numeric_answer": 2.63333,
+    "corruption_metadata": {
+      "evidence_id": "text_14",
+      "severity": "moderate",
+      "original_value": "4.6",
+      "corrupted_value": "5.060",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "question": "what was the average construction in progress impairment from 2004 to 2006 im millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 46 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "verification_evidence": {
+      "text_14": "2022 construction-in-progress impairment charges 2014for the years ended december 31 , 2006 , 2005 and 2004 , the company wrote-off approximately $ 1.0 million , $ 2.3 million and $ 4.6 million , respectively , of construction-in-progress costs , primarily associated with sites that it no longer planned to build ."
+    },
+    "gold_answer": "2.63",
+    "gold_numeric_answer": 2.63333,
+    "corruption_metadata": {
+      "evidence_id": "text_14",
+      "severity": "extreme",
+      "original_value": "4.6",
+      "corrupted_value": "46.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "AMT/2007/page_127.pdf-4",
+    "question": "what is the growth rate in the price of shares purchased by employees from 2006 to 2007?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 24.98 and $ 15.32 , respectively ."
+    },
+    "verification_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 24.98 and $ 15.32 , respectively ."
+    },
+    "gold_answer": "35.8%",
+    "gold_numeric_answer": 0.35829,
+    "corruption_metadata": null
+  },
+  {
+    "id": "AMT/2007/page_127.pdf-4",
+    "question": "what is the growth rate in the price of shares purchased by employees from 2006 to 2007?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 25.2298 and $ 15.32 , respectively ."
+    },
+    "verification_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 24.98 and $ 15.32 , respectively ."
+    },
+    "gold_answer": "35.8%",
+    "gold_numeric_answer": 0.35829,
+    "corruption_metadata": {
+      "evidence_id": "text_20",
+      "severity": "subtle",
+      "original_value": "24.98",
+      "corrupted_value": "25.2298",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "AMT/2007/page_127.pdf-4",
+    "question": "what is the growth rate in the price of shares purchased by employees from 2006 to 2007?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 27.478 and $ 15.32 , respectively ."
+    },
+    "verification_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 24.98 and $ 15.32 , respectively ."
+    },
+    "gold_answer": "35.8%",
+    "gold_numeric_answer": 0.35829,
+    "corruption_metadata": {
+      "evidence_id": "text_20",
+      "severity": "moderate",
+      "original_value": "24.98",
+      "corrupted_value": "27.4780",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "AMT/2007/page_127.pdf-4",
+    "question": "what is the growth rate in the price of shares purchased by employees from 2006 to 2007?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 249.8 and $ 15.32 , respectively ."
+    },
+    "verification_evidence": {
+      "text_20": "during the 2007 , 2006 and 2005 , offering periods , employees purchased 48886 , 53210 and 50119 shares , respectively , at weighted average prices per share of $ 33.93 , $ 24.98 and $ 15.32 , respectively ."
+    },
+    "gold_answer": "35.8%",
+    "gold_numeric_answer": 0.35829,
+    "corruption_metadata": {
+      "evidence_id": "text_20",
+      "severity": "extreme",
+      "original_value": "24.98",
+      "corrupted_value": "249.80",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-2",
+    "question": "at what price per share did awk repurchase its shares of common stock in 2017?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "verification_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "gold_answer": "77.1",
+    "gold_numeric_answer": 77.14286,
+    "corruption_metadata": null
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-2",
+    "question": "at what price per share did awk repurchase its shares of common stock in 2017?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.707 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "verification_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "gold_answer": "77.1",
+    "gold_numeric_answer": 77.14286,
+    "corruption_metadata": {
+      "evidence_id": "text_7",
+      "severity": "subtle",
+      "original_value": "0.7",
+      "corrupted_value": "0.707",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-2",
+    "question": "at what price per share did awk repurchase its shares of common stock in 2017?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.77 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "verification_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "gold_answer": "77.1",
+    "gold_numeric_answer": 77.14286,
+    "corruption_metadata": {
+      "evidence_id": "text_7",
+      "severity": "moderate",
+      "original_value": "0.7",
+      "corrupted_value": "0.770",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-2",
+    "question": "at what price per share did awk repurchase its shares of common stock in 2017?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "verification_evidence": {
+      "text_7": "the company repurchased 0.6 million shares and 0.7 million shares of common stock in the open market at an aggregate cost of $ 45 million and $ 54 million under this program for the years ended december 31 , 2018 and 2017 , respectively ."
+    },
+    "gold_answer": "77.1",
+    "gold_numeric_answer": 77.14286,
+    "corruption_metadata": {
+      "evidence_id": "text_7",
+      "severity": "extreme",
+      "original_value": "0.7",
+      "corrupted_value": "7.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-2",
+    "question": "what portion of the 1999 accrual balance related to restructurings is comprised of canceled contracts?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "verification_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "gold_answer": "50%",
+    "gold_numeric_answer": 0.5,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-2",
+    "question": "what portion of the 1999 accrual balance related to restructurings is comprised of canceled contracts?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.808 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "verification_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "gold_answer": "50%",
+    "gold_numeric_answer": 0.5,
+    "corruption_metadata": {
+      "evidence_id": "text_2",
+      "severity": "subtle",
+      "original_value": "0.8",
+      "corrupted_value": "0.808",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-2",
+    "question": "what portion of the 1999 accrual balance related to restructurings is comprised of canceled contracts?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.88 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "verification_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "gold_answer": "50%",
+    "gold_numeric_answer": 0.5,
+    "corruption_metadata": {
+      "evidence_id": "text_2",
+      "severity": "moderate",
+      "original_value": "0.8",
+      "corrupted_value": "0.880",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-2",
+    "question": "what portion of the 1999 accrual balance related to restructurings is comprised of canceled contracts?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "verification_evidence": {
+      "text_2": "as of december 3 , 1999 , approximately $ 0.8 million in accrued restructuring costs remain related to the company 2019s fiscal 1998 restructuring program .",
+      "text_3": "this balance is comprised of $ 0.3 million in severance and related charges , $ 0.1 million in lease termination costs , and $ 0.4 million in canceled contracts ."
+    },
+    "gold_answer": "50%",
+    "gold_numeric_answer": 0.5,
+    "corruption_metadata": {
+      "evidence_id": "text_2",
+      "severity": "extreme",
+      "original_value": "0.8",
+      "corrupted_value": "8.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "question": "in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.86 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "verification_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.86 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "gold_answer": "5.73",
+    "gold_numeric_answer": 5.73,
+    "corruption_metadata": null
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "question": "in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.8886 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "verification_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.86 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "gold_answer": "5.73",
+    "gold_numeric_answer": 5.73,
+    "corruption_metadata": {
+      "evidence_id": "text_21",
+      "severity": "subtle",
+      "original_value": "2.86",
+      "corrupted_value": "2.8886",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "question": "in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 3.146 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "verification_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.86 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "gold_answer": "5.73",
+    "gold_numeric_answer": 5.73,
+    "corruption_metadata": {
+      "evidence_id": "text_21",
+      "severity": "moderate",
+      "original_value": "2.86",
+      "corrupted_value": "3.1460",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "question": "in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 28.6 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "verification_evidence": {
+      "text_3": "commitments to investment-grade corporate borrowers are principally used for operating liquidity and general corporate purposes .",
+      "text_21": "of these amounts , $ 2.86 billion and $ 2.87 billion as of december 2015 and december 2014 , respectively , relate to commitments to invest in funds managed by the firm ."
+    },
+    "gold_answer": "5.73",
+    "gold_numeric_answer": 5.73,
+    "corruption_metadata": {
+      "evidence_id": "text_21",
+      "severity": "extreme",
+      "original_value": "2.86",
+      "corrupted_value": "28.60",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "question": "what portion of the total leased locations are in texas?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "verification_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "gold_answer": "13.2%",
+    "gold_numeric_answer": 0.13194,
+    "corruption_metadata": null
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "question": "what portion of the total leased locations are in texas?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81.81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "verification_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "gold_answer": "13.2%",
+    "gold_numeric_answer": 0.13194,
+    "corruption_metadata": {
+      "evidence_id": "text_10",
+      "severity": "subtle",
+      "original_value": "81",
+      "corrupted_value": "81.81",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "question": "what portion of the total leased locations are in texas?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 89.1 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "verification_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "gold_answer": "13.2%",
+    "gold_numeric_answer": 0.13194,
+    "corruption_metadata": {
+      "evidence_id": "text_10",
+      "severity": "moderate",
+      "original_value": "81",
+      "corrupted_value": "89.10",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "question": "what portion of the total leased locations are in texas?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 810 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "verification_evidence": {
+      "table_4": "state the texas of number of locations ( 1 ) is 19 ;",
+      "text_10": "we also lease approximately 81 locations outside the united states .",
+      "table_8": "state the other of number of locations ( 1 ) is 63 ;"
+    },
+    "gold_answer": "13.2%",
+    "gold_numeric_answer": 0.13194,
+    "corruption_metadata": {
+      "evidence_id": "text_10",
+      "severity": "extreme",
+      "original_value": "81",
+      "corrupted_value": "810",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "DISH/2010/page_117.pdf-2",
+    "question": "what percentage of total minimum lease payments are due in 2015?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 75970 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "verification_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 75970 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "gold_answer": "10%",
+    "gold_numeric_answer": 0.09772,
+    "corruption_metadata": null
+  },
+  {
+    "id": "DISH/2010/page_117.pdf-2",
+    "question": "what percentage of total minimum lease payments are due in 2015?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 76729.7 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "verification_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 75970 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "gold_answer": "10%",
+    "gold_numeric_answer": 0.09772,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "subtle",
+      "original_value": "75970",
+      "corrupted_value": "76729.70",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "DISH/2010/page_117.pdf-2",
+    "question": "what percentage of total minimum lease payments are due in 2015?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 83567 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "verification_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 75970 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "gold_answer": "10%",
+    "gold_numeric_answer": 0.09772,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "moderate",
+      "original_value": "75970",
+      "corrupted_value": "83567.00",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "DISH/2010/page_117.pdf-2",
+    "question": "what percentage of total minimum lease payments are due in 2015?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 759700 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "verification_evidence": {
+      "table_4": "2011 the 2015 of $ 82184 is 75970 ;",
+      "table_6": "2011 the total minimum lease payments of $ 82184 is 777443 ;"
+    },
+    "gold_answer": "10%",
+    "gold_numeric_answer": 0.09772,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "extreme",
+      "original_value": "75970",
+      "corrupted_value": "759700",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "question": "what is the yearly amortization rate for the purchased technology?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4 ;"
+    },
+    "gold_answer": "25%",
+    "gold_numeric_answer": 25.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "question": "what is the yearly amortization rate for the purchased technology?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4.04 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4 ;"
+    },
+    "gold_answer": "25%",
+    "gold_numeric_answer": 25.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "4",
+      "corrupted_value": "4.04",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "question": "what is the yearly amortization rate for the purchased technology?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4.4 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4 ;"
+    },
+    "gold_answer": "25%",
+    "gold_numeric_answer": 25.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "4",
+      "corrupted_value": "4.40",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "question": "what is the yearly amortization rate for the purchased technology?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 40 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the purchased technology of weighted average useful life ( years ) is 4 ;"
+    },
+    "gold_answer": "25%",
+    "gold_numeric_answer": 25.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "4",
+      "corrupted_value": "40",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "question": "what percent of total contractual obligations was long-term debt?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1127.6 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "verification_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1127.6 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "gold_answer": "41%",
+    "gold_numeric_answer": 0.41467,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "question": "what percent of total contractual obligations was long-term debt?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1138.876 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "verification_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1127.6 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "gold_answer": "41%",
+    "gold_numeric_answer": 0.41467,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "1127.6",
+      "corrupted_value": "1138.876",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "question": "what percent of total contractual obligations was long-term debt?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1240.36 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "verification_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1127.6 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "gold_answer": "41%",
+    "gold_numeric_answer": 0.41467,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "1127.6",
+      "corrupted_value": "1240.360",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "question": "what percent of total contractual obligations was long-term debt?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 11276 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "verification_evidence": {
+      "table_1": "contractual obligations the long-term debt of total is $ 1127.6 ; the long-term debt of 2010 is $ 2013 ; the long-term debt of 2011 and 2012 is $ 128.8 ; the long-term debt of 2013 and 2014 is $ 2013 ; the long-term debt of 2015 and thereafter is $ 998.8 ;",
+      "table_7": "contractual obligations the total contractual obligations of total is $ 2719.3 ; the total contractual obligations of 2010 is $ 118.8 ; the total contractual obligations of 2011 and 2012 is $ 423.5 ; the total contractual obligations of 2013 and 2014 is $ 172.0 ; the total contractual obligations of 2015 and thereafter is $ 2005.0 ;"
+    },
+    "gold_answer": "41%",
+    "gold_numeric_answer": 0.41467,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "1127.6",
+      "corrupted_value": "11276.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "question": "what is the percentage increase in total expense from 2017 to 2018?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_3": "the total expense of 2018 is $ 156 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "verification_evidence": {
+      "table_3": "the total expense of 2018 is $ 156 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "gold_answer": "940%",
+    "gold_numeric_answer": 940.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "question": "what is the percentage increase in total expense from 2017 to 2018?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_3": "the total expense of 2018 is $ 157.56 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "verification_evidence": {
+      "table_3": "the total expense of 2018 is $ 156 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "gold_answer": "940%",
+    "gold_numeric_answer": 940.0,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "subtle",
+      "original_value": "156",
+      "corrupted_value": "157.56",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "question": "what is the percentage increase in total expense from 2017 to 2018?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_3": "the total expense of 2018 is $ 171.6 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "verification_evidence": {
+      "table_3": "the total expense of 2018 is $ 156 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "gold_answer": "940%",
+    "gold_numeric_answer": 940.0,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "moderate",
+      "original_value": "156",
+      "corrupted_value": "171.60",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "question": "what is the percentage increase in total expense from 2017 to 2018?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_3": "the total expense of 2018 is $ 1560 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "verification_evidence": {
+      "table_3": "the total expense of 2018 is $ 156 ; the total expense of 2017 is $ 15 ;",
+      "text_2": "income taxes ."
+    },
+    "gold_answer": "940%",
+    "gold_numeric_answer": 940.0,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "extreme",
+      "original_value": "156",
+      "corrupted_value": "1560",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-2",
+    "question": "what was the five year change in the s&p 500 index?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 205 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 205 ;"
+    },
+    "gold_answer": "105",
+    "gold_numeric_answer": 105.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-2",
+    "question": "what was the five year change in the s&p 500 index?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 207.05 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 205 ;"
+    },
+    "gold_answer": "105",
+    "gold_numeric_answer": 105.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "subtle",
+      "original_value": "205",
+      "corrupted_value": "207.05",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-2",
+    "question": "what was the five year change in the s&p 500 index?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 225.5 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 205 ;"
+    },
+    "gold_answer": "105",
+    "gold_numeric_answer": 105.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "moderate",
+      "original_value": "205",
+      "corrupted_value": "225.50",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-2",
+    "question": "what was the five year change in the s&p 500 index?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 2050 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the s&p 500 index of 2009 is 100 ; the s&p 500 index of 2010 is 115 ; the s&p 500 index of 2011 is 117 ; the s&p 500 index of 2012 is 136 ; the s&p 500 index of 2013 is 180 ; the s&p 500 index of 2014 is 205 ;"
+    },
+    "gold_answer": "105",
+    "gold_numeric_answer": 105.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "extreme",
+      "original_value": "205",
+      "corrupted_value": "2050",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "question": "what are the net revenues in investment management in 2016 , in billions?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.22 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "verification_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.22 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "gold_answer": "5.8",
+    "gold_numeric_answer": 5.81308,
+    "corruption_metadata": null
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "question": "what are the net revenues in investment management in 2016 , in billions?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.2822 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "verification_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.22 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "gold_answer": "5.8",
+    "gold_numeric_answer": 5.81308,
+    "corruption_metadata": {
+      "evidence_id": "text_25",
+      "severity": "subtle",
+      "original_value": "6.22",
+      "corrupted_value": "6.2822",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "question": "what are the net revenues in investment management in 2016 , in billions?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.842 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "verification_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.22 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "gold_answer": "5.8",
+    "gold_numeric_answer": 5.81308,
+    "corruption_metadata": {
+      "evidence_id": "text_25",
+      "severity": "moderate",
+      "original_value": "6.22",
+      "corrupted_value": "6.8420",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "question": "what are the net revenues in investment management in 2016 , in billions?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 62.2 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "verification_evidence": {
+      "text_14": "net revenues in investment management were $ 7.02 billion for 2018 , 13% ( 13 % ) higher than 2017 , primarily due to significantly higher incentive fees , as a result of harvesting .",
+      "text_25": "net revenues in investment management were $ 6.22 billion for 2017 , 7% ( 7 % ) higher than 2016 , due to higher management and other fees , reflecting higher average assets under supervision , and higher transaction revenues ."
+    },
+    "gold_answer": "5.8",
+    "gold_numeric_answer": 5.81308,
+    "corruption_metadata": {
+      "evidence_id": "text_25",
+      "severity": "extreme",
+      "original_value": "6.22",
+      "corrupted_value": "62.20",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "question": "what is the total return if 100000 are invested in applied materials in 2008 and sold in 2011?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "gold_answer": "18210",
+    "gold_numeric_answer": 18210.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "question": "what is the total return if 100000 are invested in applied materials in 2008 and sold in 2011?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 119.3921 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "gold_answer": "18210",
+    "gold_numeric_answer": 18210.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "118.21",
+      "corrupted_value": "119.3921",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "question": "what is the total return if 100000 are invested in applied materials in 2008 and sold in 2011?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 130.031 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "gold_answer": "18210",
+    "gold_numeric_answer": 18210.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "118.21",
+      "corrupted_value": "130.0310",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "question": "what is the total return if 100000 are invested in applied materials in 2008 and sold in 2011?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 1182.1 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "verification_evidence": {
+      "table_1": "the applied materials of 10/26/2008 is 100.00 ; the applied materials of 10/25/2009 is 116.07 ; the applied materials of 10/31/2010 is 113.08 ; the applied materials of 10/30/2011 is 118.21 ; the applied materials of 10/28/2012 is 102.77 ; the applied materials of 10/27/2013 is 175.76 ;"
+    },
+    "gold_answer": "18210",
+    "gold_numeric_answer": 18210.0,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "118.21",
+      "corrupted_value": "1182.10",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "question": "what was the average amount expensed by the company for the company contributions to the profit sharing and other savings plans from 2013 to 2015 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million , respectively ."
+    },
+    "verification_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million , respectively ."
+    },
+    "gold_answer": "19.7",
+    "gold_numeric_answer": 19.66667,
+    "corruption_metadata": null
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "question": "what was the average amount expensed by the company for the company contributions to the profit sharing and other savings plans from 2013 to 2015 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 22.119 million and $ 17.3 million , respectively ."
+    },
+    "verification_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million , respectively ."
+    },
+    "gold_answer": "19.7",
+    "gold_numeric_answer": 19.66667,
+    "corruption_metadata": {
+      "evidence_id": "text_21",
+      "severity": "subtle",
+      "original_value": "21.9",
+      "corrupted_value": "22.119",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "question": "what was the average amount expensed by the company for the company contributions to the profit sharing and other savings plans from 2013 to 2015 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 24.09 million and $ 17.3 million , respectively ."
+    },
+    "verification_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million , respectively ."
+    },
+    "gold_answer": "19.7",
+    "gold_numeric_answer": 19.66667,
+    "corruption_metadata": {
+      "evidence_id": "text_21",
+      "severity": "moderate",
+      "original_value": "21.9",
+      "corrupted_value": "24.090",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "question": "what was the average amount expensed by the company for the company contributions to the profit sharing and other savings plans from 2013 to 2015 in millions",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 219 million and $ 17.3 million , respectively ."
+    },
+    "verification_evidence": {
+      "text_21": "for the years ended december 31 , 2015 , 2014 and 2013 , the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million , respectively ."
+    },
+    "gold_answer": "19.7",
+    "gold_numeric_answer": 19.66667,
+    "corruption_metadata": {
+      "evidence_id": "text_21",
+      "severity": "extreme",
+      "original_value": "21.9",
+      "corrupted_value": "219.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-2",
+    "question": "what was the increase in the settlements with tax authorities as a percent of the tax liabilities observed during 2013 and 2014?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8 ) ;"
+    },
+    "verification_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8 ) ;"
+    },
+    "gold_answer": "7.87%",
+    "gold_numeric_answer": 0.07879,
+    "corruption_metadata": null
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-2",
+    "question": "what was the increase in the settlements with tax authorities as a percent of the tax liabilities observed during 2013 and 2014?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8.08 ) ;"
+    },
+    "verification_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8 ) ;"
+    },
+    "gold_answer": "7.87%",
+    "gold_numeric_answer": 0.07879,
+    "corruption_metadata": {
+      "evidence_id": "table_5",
+      "severity": "subtle",
+      "original_value": "8",
+      "corrupted_value": "8.08",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-2",
+    "question": "what was the increase in the settlements with tax authorities as a percent of the tax liabilities observed during 2013 and 2014?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8.8 ) ;"
+    },
+    "verification_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8 ) ;"
+    },
+    "gold_answer": "7.87%",
+    "gold_numeric_answer": 0.07879,
+    "corruption_metadata": {
+      "evidence_id": "table_5",
+      "severity": "moderate",
+      "original_value": "8",
+      "corrupted_value": "8.80",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-2",
+    "question": "what was the increase in the settlements with tax authorities as a percent of the tax liabilities observed during 2013 and 2014?",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 80 ) ;"
+    },
+    "verification_evidence": {
+      "table_4": "december 31 , the reductions for tax positions of prior years of 2015 is -2 ( 2 ) ; the reductions for tax positions of prior years of 2014 is -4 ( 4 ) ; the reductions for tax positions of prior years of 2013 is -2 ( 2 ) ;",
+      "table_5": "december 31 , the settlements with tax authorities of 2015 is -2 ( 2 ) ; the settlements with tax authorities of 2014 is -29 ( 29 ) ; the settlements with tax authorities of 2013 is -8 ( 8 ) ;"
+    },
+    "gold_answer": "7.87%",
+    "gold_numeric_answer": 0.07879,
+    "corruption_metadata": {
+      "evidence_id": "table_5",
+      "severity": "extreme",
+      "original_value": "8",
+      "corrupted_value": "80",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-3",
+    "question": "what was map's 3 year growth of gasoline production?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 748 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 748 ;"
+    },
+    "gold_answer": "3.7%",
+    "gold_numeric_answer": 0.03743,
+    "corruption_metadata": null
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-3",
+    "question": "what was map's 3 year growth of gasoline production?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 755.48 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 748 ;"
+    },
+    "gold_answer": "3.7%",
+    "gold_numeric_answer": 0.03743,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "748",
+      "corrupted_value": "755.48",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-3",
+    "question": "what was map's 3 year growth of gasoline production?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 822.8 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 748 ;"
+    },
+    "gold_answer": "3.7%",
+    "gold_numeric_answer": 0.03743,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "748",
+      "corrupted_value": "822.80",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-3",
+    "question": "what was map's 3 year growth of gasoline production?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 7480 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( thousands of barrels per day ) the gasoline of 2003 is 776 ; the gasoline of 2002 is 773 ; the gasoline of 2001 is 748 ;"
+    },
+    "gold_answer": "3.7%",
+    "gold_numeric_answer": 0.03743,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "748",
+      "corrupted_value": "7480",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "question": "what portion of the long-term debt is due in the next 12 months?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10591 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "verification_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10591 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "gold_answer": "3.1%",
+    "gold_numeric_answer": 0.03135,
+    "corruption_metadata": null
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "question": "what portion of the long-term debt is due in the next 12 months?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10696.91 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "verification_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10591 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "gold_answer": "3.1%",
+    "gold_numeric_answer": 0.03135,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "subtle",
+      "original_value": "10591",
+      "corrupted_value": "10696.91",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "question": "what portion of the long-term debt is due in the next 12 months?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 11650.1 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "verification_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10591 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "gold_answer": "3.1%",
+    "gold_numeric_answer": 0.03135,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "moderate",
+      "original_value": "10591",
+      "corrupted_value": "11650.10",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "question": "what portion of the long-term debt is due in the next 12 months?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 105910 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "verification_evidence": {
+      "table_1": "type of obligations the long-term debt ( 1 ) of total is $ 10591 ; the long-term debt ( 1 ) of payments due in less than 1 year is $ 332 ; the long-term debt ( 1 ) of payments due in 1-3 years is $ 1573 ; the long-term debt ( 1 ) of payments due in 3-5 years is $ 2536 ; the long-term debt ( 1 ) of payments due in more than 5 years is $ 6150 ;"
+    },
+    "gold_answer": "3.1%",
+    "gold_numeric_answer": 0.03135,
+    "corruption_metadata": {
+      "evidence_id": "table_1",
+      "severity": "extreme",
+      "original_value": "10591",
+      "corrupted_value": "105910",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "question": "what was the percent change in net unrealized loss on available-for-sale securities between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1636 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1636 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "gold_answer": "-68%",
+    "gold_numeric_answer": 2.18154,
+    "corruption_metadata": null
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "question": "what was the percent change in net unrealized loss on available-for-sale securities between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1652.36 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1636 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "gold_answer": "-68%",
+    "gold_numeric_answer": 2.18154,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "subtle",
+      "original_value": "-1636",
+      "corrupted_value": "-1652.36",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "question": "what was the percent change in net unrealized loss on available-for-sale securities between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1799.6 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1636 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "gold_answer": "-68%",
+    "gold_numeric_answer": 2.18154,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "moderate",
+      "original_value": "-1636",
+      "corrupted_value": "-1799.60",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "question": "what was the percent change in net unrealized loss on available-for-sale securities between 2008 and 2009?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -16360 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "verification_evidence": {
+      "table_3": "( in millions ) the net unrealized loss on available-for-sale securities of 2009 is -1636 ( 1636 ) ; the net unrealized loss on available-for-sale securities of 2008 is -5205 ( 5205 ) ; the net unrealized loss on available-for-sale securities of 2007 is -678 ( 678 ) ;"
+    },
+    "gold_answer": "-68%",
+    "gold_numeric_answer": 2.18154,
+    "corruption_metadata": {
+      "evidence_id": "table_3",
+      "severity": "extreme",
+      "original_value": "-1636",
+      "corrupted_value": "-16360",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "question": "what was the average impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38 ;"
+    },
+    "gold_answer": "35000000",
+    "gold_numeric_answer": 35000000.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "question": "what was the average impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38.38 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38 ;"
+    },
+    "gold_answer": "35000000",
+    "gold_numeric_answer": 35000000.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "subtle",
+      "original_value": "38",
+      "corrupted_value": "38.38",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "question": "what was the average impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 41.8 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38 ;"
+    },
+    "gold_answer": "35000000",
+    "gold_numeric_answer": 35000000.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "moderate",
+      "original_value": "38",
+      "corrupted_value": "41.80",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "question": "what was the average impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?",
+    "complexity": "hard",
+    "num_operations": 3,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 380 ;"
+    },
+    "verification_evidence": {
+      "table_1": "( in millions ) the december 31 2008 of 1 basis point increase in jpmorgan chase credit spread is $ 32 ;",
+      "table_2": "( in millions ) the december 31 2007 of 1 basis point increase in jpmorgan chase credit spread is $ 38 ;"
+    },
+    "gold_answer": "35000000",
+    "gold_numeric_answer": 35000000.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "extreme",
+      "original_value": "38",
+      "corrupted_value": "380",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-1",
+    "question": "the specific reserves in the alll as of december 31 , 2012 were what percent of the tdr portfolio?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 587 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "verification_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 587 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "gold_answer": "20.5%",
+    "gold_numeric_answer": 0.20532,
+    "corruption_metadata": null
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-1",
+    "question": "the specific reserves in the alll as of december 31 , 2012 were what percent of the tdr portfolio?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 592.87 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "verification_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 587 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "gold_answer": "20.5%",
+    "gold_numeric_answer": 0.20532,
+    "corruption_metadata": {
+      "evidence_id": "text_6",
+      "severity": "subtle",
+      "original_value": "587",
+      "corrupted_value": "592.87",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-1",
+    "question": "the specific reserves in the alll as of december 31 , 2012 were what percent of the tdr portfolio?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 645.7 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "verification_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 587 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "gold_answer": "20.5%",
+    "gold_numeric_answer": 0.20532,
+    "corruption_metadata": {
+      "evidence_id": "text_6",
+      "severity": "moderate",
+      "original_value": "587",
+      "corrupted_value": "645.70",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-1",
+    "question": "the specific reserves in the alll as of december 31 , 2012 were what percent of the tdr portfolio?",
+    "complexity": "easy",
+    "num_operations": 1,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 5870 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "verification_evidence": {
+      "table_7": "in millions the total tdrs of dec . 312012 is $ 2859 ; the total tdrs of dec . 312011 is $ 2203 ;",
+      "text_5": "once a loan becomes a tdr , it will continue to be reported as a tdr until it is ultimately repaid in full , the collateral is foreclosed upon , or it is fully charged off .",
+      "text_6": "we held specific reserves in the alll of $ 587 million and $ 580 million at december 31 , 2012 and december 31 , 2011 , respectively , for the total tdr portfolio ."
+    },
+    "gold_answer": "20.5%",
+    "gold_numeric_answer": 0.20532,
+    "corruption_metadata": {
+      "evidence_id": "text_6",
+      "severity": "extreme",
+      "original_value": "587",
+      "corrupted_value": "5870",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-3",
+    "question": "in 2017 what was the percent of the total amortization expense that was due in 2019",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "gold_answer": "26.3%",
+    "gold_numeric_answer": 0.26341,
+    "corruption_metadata": null
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-3",
+    "question": "in 2017 what was the percent of the total amortization expense that was due in 2019",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52.52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "gold_answer": "26.3%",
+    "gold_numeric_answer": 0.26341,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "subtle",
+      "original_value": "52",
+      "corrupted_value": "52.52",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-3",
+    "question": "in 2017 what was the percent of the total amortization expense that was due in 2019",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 57.2 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "gold_answer": "26.3%",
+    "gold_numeric_answer": 0.26341,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "moderate",
+      "original_value": "52",
+      "corrupted_value": "57.20",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "HUM/2017/page_118.pdf-3",
+    "question": "in 2017 what was the percent of the total amortization expense that was due in 2019",
+    "complexity": "hard",
+    "num_operations": 5,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 520 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the 2018 of ( in millions ) is $ 64 ;",
+      "table_3": "the 2019 of ( in millions ) is 54 ;",
+      "table_4": "the 2020 of ( in millions ) is 52 ;",
+      "table_5": "the 2021 of ( in millions ) is 19 ;",
+      "table_6": "the 2022 of ( in millions ) is 16 ;"
+    },
+    "gold_answer": "26.3%",
+    "gold_numeric_answer": 0.26341,
+    "corruption_metadata": {
+      "evidence_id": "table_4",
+      "severity": "extreme",
+      "original_value": "52",
+      "corrupted_value": "520",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;"
+    },
+    "verification_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;"
+    },
+    "gold_answer": "29%",
+    "gold_numeric_answer": 0.27273,
+    "corruption_metadata": null
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.888 ;"
+    },
+    "verification_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;"
+    },
+    "gold_answer": "29%",
+    "gold_numeric_answer": 0.27273,
+    "corruption_metadata": {
+      "evidence_id": "table_5",
+      "severity": "subtle",
+      "original_value": "8.8",
+      "corrupted_value": "8.888",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 9.68 ;"
+    },
+    "verification_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;"
+    },
+    "gold_answer": "29%",
+    "gold_numeric_answer": 0.27273,
+    "corruption_metadata": {
+      "evidence_id": "table_5",
+      "severity": "moderate",
+      "original_value": "8.8",
+      "corrupted_value": "9.680",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 88 ;"
+    },
+    "verification_evidence": {
+      "table_5": "( in millions ) the receivables from brokers of 2010 is 11.2 ; the receivables from brokers of 2009 is 8.8 ;"
+    },
+    "gold_answer": "29%",
+    "gold_numeric_answer": 0.27273,
+    "corruption_metadata": {
+      "evidence_id": "table_5",
+      "severity": "extreme",
+      "original_value": "8.8",
+      "corrupted_value": "88.0",
+      "relative_error": "9"
+    }
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "question": "what would 2015 net revenue have been in millions assuming there was no impact from both the retail electric price change and the impact of volume/weather in the year?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "clean",
+    "retrieval_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 187 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 187 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "gold_answer": "6111",
+    "gold_numeric_answer": 6111.0,
+    "corruption_metadata": null
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "question": "what would 2015 net revenue have been in millions assuming there was no impact from both the retail electric price change and the impact of volume/weather in the year?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "subtle",
+    "retrieval_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 188.87 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 187 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "gold_answer": "6111",
+    "gold_numeric_answer": 6111.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "subtle",
+      "original_value": "187",
+      "corrupted_value": "188.87",
+      "relative_error": "0.01"
+    }
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "question": "what would 2015 net revenue have been in millions assuming there was no impact from both the retail electric price change and the impact of volume/weather in the year?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "moderate",
+    "retrieval_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 205.7 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 187 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "gold_answer": "6111",
+    "gold_numeric_answer": 6111.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "moderate",
+      "original_value": "187",
+      "corrupted_value": "205.70",
+      "relative_error": "0.10"
+    }
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "question": "what would 2015 net revenue have been in millions assuming there was no impact from both the retail electric price change and the impact of volume/weather in the year?",
+    "complexity": "medium",
+    "num_operations": 2,
+    "severity": "extreme",
+    "retrieval_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 1870 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "verification_evidence": {
+      "table_2": "the retail electric price of amount ( in millions ) is 187 ;",
+      "table_3": "the volume/weather of amount ( in millions ) is 95 ;",
+      "table_8": "the 2015 net revenue of amount ( in millions ) is $ 5829 ;"
+    },
+    "gold_answer": "6111",
+    "gold_numeric_answer": 6111.0,
+    "corruption_metadata": {
+      "evidence_id": "table_2",
+      "severity": "extreme",
+      "original_value": "187",
+      "corrupted_value": "1870",
+      "relative_error": "9"
+    }
+  }
+]
